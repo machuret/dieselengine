@@ -16,6 +16,16 @@ Use semantic colour tokens on surfaces that follow the theme. Fixed palette valu
 
 Literal values for breakpoints, ratios, structural widths or grid tracks can stay with the layout. These describe how it works. CSS keywords such as `auto`, `inherit`, `transparent` and `currentColor`, and unitless zero remain available.
 
+Use `--type-body`, `--type-article-title`, `--type-section-title`, `--type-subheading` and `--type-label` for their named roles. Use `--type-body-leading`, `--type-title-leading` and `--type-heading-leading` for reading, display and subheadings respectively. Apply these to existing prose before assigning a new size. The homepage loads Playfair for its headline accent. Other routes load the variable body font and use system Georgia for editorial headings.
+
+### Colour roles
+
+Use navy and steel blue for the site frame and fixed technical graphics. Mint marks the primary action and highlights technical graphics. Use blue for underlined reading links and sky for secondary actions or focus on fixed dark panels. Reserve orange for stop instructions and emergency guidance. Pair urgency colours with text labels.
+
+A navy panel uses fixed on-navy ink and a sky focus ring regardless of the reading theme. A reading panel uses themed text, link and focus tokens. Use the control border for input boundaries and the lighter border for decorative separators. Keep photo overlays and shadow colours in the shared token sheet.
+
+For a new colour, record its role and check the foreground against its actual surface in each applicable theme. Regular text must meet 4.5:1. Essential control boundaries and focus indicators must meet 3:1 against adjacent surfaces.
+
 ## Adding a component or page
 
 Use `LinkCard` for editorial, supplier and pathway links. Where a new component needs its own styles, scope the selectors and use existing tokens.
@@ -40,7 +50,7 @@ Keep class names specific to the component. Express variants with an explicit mo
 ## Checks and exceptions
 
 - `npm run check:styles` checks source styles, tokens and authored markup. It blocks unknown or circular token references, duplicate token names, inline fallbacks, protected literals, inline styles, CSS injection and selectors that escape an existing route scope.
-- `npm run test:styles` exercises token references and value detection. `npm run build` runs the source check, then scans the generated HTML for inline style attributes before the existing content and SEO checks.
+- `npm run test:styles` exercises token references, value detection, shared contrast pairs and diagnostic caption styling. `npm run build` runs the source check, then scans the generated HTML for inline style attributes before the existing content and SEO checks.
 - `!important` is reserved for print and reduced-motion overrides. Inline styles and page-level embedded styles are prohibited. The only runtime style exception is the supporters widget’s measured `--motion-sponsor-duration`. Its default is in the token sheet.
 
 Before moving a shared selector, check the homepage, a fault article, the brand directory, a provider and the relevant special-purpose route at desktop and phone widths.

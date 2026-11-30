@@ -1,13 +1,25 @@
 ---
+import { readFileSync } from "node:fs";
+
+const tokens = readFileSync("public/styles/tokens.css", "utf8");
+const mastheadColour = tokens.match(/^\s*--color-masthead:\s*(#[\da-f]{6});/im)?.[1];
+if (!mastheadColour) throw new Error("The masthead colour token must be a six-digit hex value.");
+
 interface Props {
   scope?: 'home' | 'article';
 }
 
 const { scope } = Astro.props;
+const family = scope === 'home'
+  ? 'Playfair+Display:ital,wght@1,400&family=Plus+Jakarta+Sans:wght@400..800'
+  : 'Plus+Jakarta+Sans:wght@400..800';
 ---
+<meta name="theme-color" content={mastheadColour} />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
-<link rel="stylesheet" href="/styles.css" />
+<link rel="stylesheet" href={`https://fonts.googleapis.com/css2?family=${family}&display=swap`} />
+<link rel="stylesheet" href="/styles/tokens.css" />
+<link rel="stylesheet" href="/styles/foundation.css" />
+<link rel="stylesheet" href="/styles/content.css" />
 {scope === 'article' && <link rel="stylesheet" href="/styles/editorial.css" />}
 {scope && <link rel="stylesheet" href={`/styles/${scope}.css`} />}

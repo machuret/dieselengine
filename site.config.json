@@ -1,12 +1,12 @@
 {
   "domain": "https://www.marinedieselengine.com.au",
-  "name": "Marine Diesel Engine Guide",
-  "shortName": "Marine Diesel Engine Guide",
+  "name": "Marine Diesel Resource",
+  "shortName": "Marine Diesel Resource",
   "publisherName": "YouSail",
   "publisherUrl": "https://yousail.com.au/",
   "abn": "90 704 587 493",
   "tagline": "Independent marine diesel information for Australia",
-  "description": "Independent Australian guides to marine diesel engines, faults, service costs and how to find a marine mechanic. We do not sell repairs.",
+  "description": "Independent Australian resources for marine diesel troubleshooting, maintenance, engine identification, repair costs and finding a local mechanic.",
   "locale": "en-AU",
   "country": "AU",
   "_comment_publishing": "defaultAuthor is the publishing organisation and is a legitimate byline. defaultReviewer must be a real, named marine mechanic whose review can be substantiated \u2014 never a placeholder, nickname or unrelated business. Leave it null until that person has reviewed the material.",
@@ -191,7 +191,8 @@
   ],
   "_comment_staticRoutes": "Pages built from .astro rather than content/. They are real URLs and must appear in the sitemap \u2014 the homepage is the most important URL on the site and was previously absent from it entirely.",
   "heroFigure": {
-    "src": "/images/marine-diesel-engine-bay.jpg",
+    "src": "/images/marine-diesel-engine-bay.webp",
+    "mobileSrc": "/images/marine-diesel-engine-bay-phone.webp",
     "alt": "Compact inboard marine diesel engine installed in a yacht engine bay, with the alternator, drive belt, coolant reservoir, hoses and raw-water strainer visible.",
     "caption": "Know what you are looking at before you start troubleshooting. Our guides explain the systems around the engine as well as the engine itself."
   },
