@@ -3,7 +3,7 @@ import site from '../../site.config.json' with { type: 'json' };
 ---
 <div class="site-notice"><a href="/guides/emergency-engine-shutdown/">Engine trouble on the water? Read the emergency shutdown guide.</a></div>
 <header class="site">
-  <div class="brand" aria-label="Marine Diesel Troubleshooting, published by YouSail">
+  <div class="brand" aria-label={`${site.name}, published by ${site.publisherName}`}>
     {/* A propeller-and-water mark: specific to marine, no anchors or rope. */}
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <circle cx="12" cy="12" r="2.1" fill="currentColor" />
@@ -16,7 +16,7 @@ import site from '../../site.config.json' with { type: 'json' };
       <path d="M2 21c1.6 0 1.6-1.2 3.2-1.2S6.8 21 8.4 21s1.6-1.2 3.2-1.2S13.2 21 14.8 21s1.6-1.2 3.2-1.2S19.6 21 22 21"
             stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".45" />
     </svg>
-    <a class="brand-guide" href="/">Marine Diesel Troubleshooting</a>
+    <a class="brand-guide" href="/">{site.name}</a>
     <span class="brand-divider" aria-hidden="true">|</span>
     <a class="brand-publisher" href={site.publisherUrl}>YouSail</a>
   </div>

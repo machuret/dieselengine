@@ -4,7 +4,7 @@ import site from '../../site.config.json' with { type: 'json' };
 
 const page = {
   url: '/search/', title: 'Search Marine Diesel Guides',
-  seoTitle: 'Search Marine Diesel Engine Guides', pageType: 'search',
+  seoTitle: `Search ${site.name}`, pageType: 'search',
   status: 'ready', author: site.defaultAuthor, reviewer: null,
   needsReviewer: false, parent: '/', parentTitle: 'Home',
   schema: ['WebPage', 'BreadcrumbList'], updated: site.legalUpdated,
