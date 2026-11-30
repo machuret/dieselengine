@@ -211,19 +211,21 @@ const jsonld = {
       </div>
     )}
 
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <ol>
-        {crumbs.map((c, i) => (
-          <li>
-            {i < crumbs.length - 1
-              ? <a href={c.url}>{c.name}</a>
-              : <span aria-current="page">{c.name}</span>}
-          </li>
-        ))}
-      </ol>
-    </nav>
-
     <main id="main">
+      <div class:list={[{ 'article-cover': Astro.slots.has('cover'), 'article-cover--compact': page.pageType === 'symptom' }]}>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            {crumbs.map((c, i) => (
+              <li>
+                {i < crumbs.length - 1
+                  ? <a href={c.url}>{c.name}</a>
+                  : <span aria-current="page">{c.name}</span>}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <slot name="cover" />
+      </div>
       <div class="layout">
         <article class="prose">
           {(page.pageType === 'brand-hub' || page.pageType === 'distributor') && <BrandIdentity page={page} />}

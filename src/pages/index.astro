@@ -112,7 +112,6 @@ const jsonld = {
       <section class="hero deep-band">
        <div class="hero-inner">
         <div class="hero-main">
-          <p class="eyebrow">Australia’s independent marine diesel guide</p>
           <h1>Marine diesel <em>troubleshooting</em></h1>
           <p class="hero-lede">
             Start with the symptom, understand what affects the repair quote,
@@ -122,10 +121,26 @@ const jsonld = {
             <a class="hero-action" href="#triage-h">Find my engine symptom</a>
             <a class="hero-action hero-action--secondary" href="/find-a-marine-mechanic/">Find a mechanic</a>
           </div>
+          <ul class="hero-proof" aria-label="About this guide">
+            <li>Independent advice</li><li>Australian waters</li><li>Safety guidance</li>
+          </ul>
         </div>
         {site.heroFigure && <img class="hero-photo" src={site.heroFigure.src}
           alt={site.heroFigure.alt} width="1672" height="941" fetchpriority="high" />}
        </div>
+       <aside class="hero-guides" aria-label="Featured guides">
+         <a href="/marine-engine-problems/">
+           <strong>Start with the symptom</strong>
+           <span>Find the next check for lost cooling water, hard starting, overheating, smoke and other common faults.</span>
+           <span class="hero-guide-link">Browse the fault guides →</span>
+         </a>
+         <a href="/costs/">
+           <strong>What affects a repair quote?</strong>
+           <span>Know what to ask about labour, parts, marina access and haul-out before you book.</span>
+           <span class="hero-guide-link">Understand the quote →</span>
+         </a>
+       </aside>
+      </section>
         <aside class="triage symptom-index wrap" aria-labelledby="triage-h">
           <h2 id="triage-h">What is your engine doing?</h2>
           <ul>
@@ -141,7 +156,6 @@ const jsonld = {
           <p class="all"><a href="/marine-engine-problems/">All 35 symptoms <span aria-hidden="true">&rarr;</span></a></p>
           <p class="all"><a href="/guides/emergency-engine-shutdown/">Emergency shutdown guidance <span aria-hidden="true">&rarr;</span></a></p>
         </aside>
-      </section>
 
       <section class="trust-strip wrap" aria-label="What you will find here">
         <p><strong>Independent advice</strong><span>No repair shop, parts sales or hidden pitch.</span></p>

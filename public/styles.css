@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
 /* ==========================================================================
    marinedieselengine.com.au
 
@@ -14,22 +16,26 @@
    ========================================================================== */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
+  --school-navy: #354f70;
+  --school-sky: #b9e5f4;
+  --school-orange: #ff571b;
+  --school-cover: linear-gradient(110deg, #0b2443, #164777 64%, #1f7693);
 
   /* Ground is a faint gelcoat green-grey, not cream. */
-  --paper:      #f4f6f5;
+  --paper:      #f5f7fa;
   --surface:    #ffffff;
-  --sunk:       #e9edeb;   /* wells, table heads */
-  --ink:        #0e1c1e;   /* deep blue-green, not a tinted grey-black */
-  --ink-2:      #33474a;
-  --muted:      #54686a;
-  --rule:       #d7dedc;
-  --hair:       #e6ebe9;
+  --sunk:       #e8f1f7;
+  --ink:        #102e52;
+  --ink-2:      #263e56;
+  --muted:      #52677c;
+  --rule:       #d7e3ee;
+  --hair:       #e6edf4;
 
   /* Structural accent: marine engine green. */
-  --accent:     #0e5a56;
-  --accent-2:   #0a4340;
-  --wash:       #e2edeb;
+  --accent:     #17628e;
+  --accent-2:   #10486e;
+  --wash:       #e9f4fb;
 
   /* Reserved for the shut-down layer. Marine safety orange. */
   --signal:     #c1440e;
@@ -59,7 +65,7 @@
 
   --measure: 37rem;
   --gutter: clamp(1.25rem, 5vw, 2.5rem);
-  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font: "Plus Jakarta Sans", system-ui, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
   /* Radii vary with hierarchy rather than one value everywhere. */
@@ -68,15 +74,6 @@
   --r-lg: 20px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper:#07100f; --surface:#0f1b1d; --sunk:#152426;
-    --ink:#e7eeec; --ink-2:#b7c7c6; --muted:#8b9fa0;
-    --rule:#233538; --hair:#1a2b2e;
-    --accent:#5ecdb9; --accent-2:#8fe0d0; --wash:#0f2d2c;
-    --signal:#ff8a5c; --signal-ink:#ffb593; --signal-wash:#2e1408;
-  }
-}
 :root[data-theme="dark"] {
   --paper:#07100f; --surface:#0f1b1d; --sunk:#152426;
   --ink:#e7eeec; --ink-2:#b7c7c6; --muted:#8b9fa0;
@@ -1714,32 +1711,31 @@ footer.site nav a:hover { color: var(--accent); text-decoration: underline; }
 }
 .hero .hero-main { padding: 0; min-width: 0; max-width: 46rem; }
 .hero h1 {
-  max-width: 16ch; font-family: system-ui, sans-serif; font-size: clamp(2.5rem, 5vw, 4.8rem);
+  max-width: 17ch; font-family: var(--font); font-size: clamp(2.4rem, 5.5vw, 5rem);
   font-weight: 750; line-height: 1.04; letter-spacing: -.055em;
 }
-.hero h1 em { font: italic 500 1em/1 var(--editorial-face); letter-spacing: -.055em; }
+.hero h1 em { font: italic 400 1em/1 "Playfair Display", Georgia, serif; letter-spacing: -.045em; }
 .hero .eyebrow { color: #c6e4f4; }
 .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin-top: 1.25rem; }
-.hero .hero-action { margin: 0; border-radius: 999px; color: white; background: #b64012; padding: .85rem 1.2rem; }
-.hero .hero-action:hover { color: white; background: #8e300e; }
-.hero .hero-action--secondary { color: #152f48; background: #d8ecf8; }
+.hero .hero-action { margin: 0; border-radius: 999px; color: #231407; background: var(--school-orange); padding: .8rem 1.35rem; }
+.hero .hero-action:hover { color: #231407; background: #ff8554; }
+.hero .hero-action--secondary { color: #152f48; background: var(--school-sky); }
 .hero .hero-action--secondary:hover { color: #152f48; background: white; }
-.hero .symptom-index {
-  width: 100%; max-width: 38rem; margin: 0; padding: clamp(1rem, 3vw, 1.7rem);
+.symptom-index {
+  margin: clamp(1.25rem, 4vw, 3rem) auto; padding: clamp(1rem, 3vw, 1.7rem);
   color: #17334c; background: #f7fafc; border: 1px solid #d9e6f0; border-radius: 1.25rem;
 }
-.hero .symptom-index h2 {
+.symptom-index h2 {
   color: inherit; margin-bottom: .45rem; font: 700 1.1rem/1.3 system-ui, sans-serif;
   letter-spacing: 0; text-transform: none;
 }
-.hero .symptom-index h2::after { content: none; }
-.hero .symptom-index ul { grid-template-columns: 1fr; }
-.hero .symptom-index li { border-color: #d9e6f0; }
-.hero .symptom-index a, .hero .symptom-index .q { color: #17334c; }
-.hero .symptom-index a:hover, .hero .symptom-index a:focus-visible { background: #e9f3fa; }
-.hero .symptom-index .a { color: #465e73; }
-.hero .symptom-index [data-sev="stop"] .a { color: #a1300a; }
-.hero .symptom-index .all { margin-top: .4rem; }
+.symptom-index h2::after { content: none; }
+.symptom-index li { border-color: #d9e6f0; }
+.symptom-index a, .symptom-index .q { color: #17334c; }
+.symptom-index a:hover, .symptom-index a:focus-visible { background: #e9f3fa; }
+.symptom-index .a { color: #465e73; }
+.symptom-index [data-sev="stop"] .a { color: #a1300a; }
+.symptom-index .all { margin-top: .4rem; }
 .brand-identity { margin: 0 0 1rem; color: var(--muted); font-size: .83rem; }
 .brand-rail__list {
   list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
@@ -1759,7 +1755,47 @@ footer.site nav a:hover { color: var(--accent); text-decoration: underline; }
 .symptom-questions h3 { margin: 0 0 .5rem; font-size: 1rem; }
 .symptom-questions ul { margin: 0; padding-left: 1.1rem; }
 .symptom-questions li + li { margin-top: .45rem; }
-header.site { background: #203d5b; }
-header.site nav .nav-cta { color: white; background: #b64012; border-radius: 999px; }
-header.site nav .nav-cta:hover, header.site nav .nav-cta:focus-visible { color: white; background: #8e300e; }
-@media (min-width: 55rem) { .hero { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); min-height: 33rem; } }
+.site-notice {
+  padding: .55rem var(--gutter); text-align: center; font-size: .86rem;
+  color: #231407; background: var(--school-orange);
+}
+.site-notice a { color: inherit; font-weight: 700; }
+header.site { background: var(--school-navy); }
+header.site .brand-publisher { color: var(--school-sky); }
+header.site .nav-group summary { color: #fff; }
+header.site nav .nav-cta { color: #102e52; background: var(--school-sky); border-radius: 999px; }
+header.site nav .nav-cta:hover, header.site nav .nav-cta:focus-visible { color: #102e52; background: #fff; }
+.hero .hero-lede { max-width: 55ch; }
+.hero-action, header.site .nav-cta {
+  font-size: .8rem; letter-spacing: .07em; text-transform: uppercase;
+}
+.hero-proof {
+  display: flex; flex-wrap: wrap; gap: .3rem 1.15rem; margin: 1.3rem 0 0; padding: 0; list-style: none;
+  color: #e7f3ff; font-size: .82rem; font-weight: 650;
+}
+.hero-proof li::before { content: "✓"; margin-right: .4rem; color: var(--school-sky); }
+.hero-guides { display: grid; gap: .8rem; }
+.hero-guides a {
+  display: grid; gap: .55rem; padding: clamp(1rem, 2vw, 1.55rem); border: 1px solid rgb(255 255 255 / .34);
+  border-radius: .85rem; backdrop-filter: blur(16px); background: rgb(12 36 60 / .63);
+  color: white; text-decoration: none;
+}
+.hero-guides a:hover, .hero-guides a:focus-visible { background: rgb(12 36 60 / .82); }
+.hero-guides strong { font-size: clamp(1.05rem, 2vw, 1.35rem); line-height: 1.2; }
+.hero-guides span { font-size: .9rem; line-height: 1.5; }
+.hero-guide-link { color: var(--school-sky); font-weight: 700; }
+.article-cover {
+  margin: 0 calc(-1 * var(--gutter)) 2rem; padding-bottom: clamp(2rem, 5vw, 4rem);
+  color: #fff; background: var(--school-cover);
+}
+.article-cover--compact { padding-bottom: 1.5rem; }
+.article-cover .breadcrumb { border: 0; color: #e0edfa; }
+.article-cover .breadcrumb a { color: #e0edfa; }
+.article-cover > h1 {
+  margin: 0 auto; max-width: 72rem; padding: 0 var(--gutter); color: #fff; text-wrap: balance;
+  font-size: clamp(2.15rem, 5vw, 4rem); line-height: 1.06; letter-spacing: -.045em;
+}
+@media (min-width: 55rem) {
+  .hero { grid-template-columns: minmax(0, 1.45fr) minmax(0, .95fr); min-height: 38rem; }
+}
+@media print { .site-notice { display: none; } .article-cover, .article-cover > h1 { background: white; color: black; } }

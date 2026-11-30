@@ -17,13 +17,13 @@ const { page } = Astro.props;
 const { Content } = page;
 ---
 <Page page={page}>
+  <h1 slot="cover">{page.h1}</h1>
   {page.url === '/find-a-marine-mechanic/' ? (
     <>
       <p class="kicker">Verified Australian directory</p>
-      <h1>{page.h1}</h1>
       <p class="lead">Start with a current provider listing, then use the detailed trade, pricing and booking guide below to choose the right specialist.</p>
       <ProviderDirectory />
       <div class="mechanic-details"><Content /></div>
     </>
-  ) : <><h1>{page.h1}</h1><Content /></>}
+  ) : <Content />}
 </Page>
