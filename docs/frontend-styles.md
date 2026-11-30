@@ -16,6 +16,8 @@ Use semantic colour tokens on surfaces that follow the theme. Fixed palette valu
 
 Literal values for breakpoints, ratios, structural widths or grid tracks can stay with the layout. These describe how it works. CSS keywords such as `auto`, `inherit`, `transparent` and `currentColor`, and unitless zero remain available.
 
+Use `--type-body`, `--type-article-title`, `--type-section-title`, `--type-subheading` and `--type-label` for their named roles. Use `--type-body-leading`, `--type-title-leading` and `--type-heading-leading` for reading, display and subheadings respectively. Apply these to existing prose before assigning a new size. The homepage loads Playfair for its headline accent. Other routes load the variable body font and use system Georgia for editorial headings.
+
 ## Adding a component or page
 
 Use `LinkCard` for editorial, supplier and pathway links. Where a new component needs its own styles, scope the selectors and use existing tokens.

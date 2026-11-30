@@ -3,8 +3,8 @@ import Page from '../layouts/Page.astro';
 import site from '../../site.config.json' with { type: 'json' };
 
 const page = {
-  url: '/about/', title: 'About the Marine Diesel Engine Guide',
-  seoTitle: 'About the Marine Diesel Engine Guide', pageType: 'about',
+  url: '/about/', title: 'About the Marine Diesel Resource',
+  seoTitle: 'About the Marine Diesel Resource', pageType: 'about',
   status: 'ready', author: site.defaultAuthor, reviewer: null,
   needsReviewer: false, parent: '/', parentTitle: 'Home',
   schema: ['AboutPage', 'BreadcrumbList'], updated: '2026-10-02',
@@ -18,8 +18,8 @@ const page = {
     { depth: 2, slug: 'the-yousail-network', text: 'The YouSail network' },
     { depth: 2, slug: 'contact-us', text: 'Contact us' },
   ],
-  description: 'Meet the people behind YouSail’s Marine Diesel Engine Guide and see how its independent Australian engine guides are researched.',
-  primaryKeyword: 'about Marine Diesel Engine Guide', searchIntent: 'Navigational',
+  description: 'Meet the people behind YouSail’s Marine Diesel Resource and see how its independent Australian engine guides are researched.',
+  primaryKeyword: 'about Marine Diesel Resource', searchIntent: 'Navigational',
   extraSchema: [
     {
       '@type': 'Person',
@@ -36,7 +36,7 @@ const page = {
 <Page page={page}>
   <header class="about-hero">
     <p class="kicker">Independent Australian publication</p>
-    <h1>About the Marine Diesel Engine Guide</h1>
+    <h1>About the Marine Diesel Resource</h1>
     <p>
       We make marine diesel information easier to find, compare and use.
       <a href={site.publisherUrl} rel="noopener noreferrer">YouSail</a> publishes
@@ -70,7 +70,7 @@ const page = {
       <p>
         Gabriel is a marketer, researcher and sailor in the making. He has spent
         more than a decade turning difficult-to-find information into useful
-        digital resources. YouSail’s Marine Diesel Engine Guide applies that work to
+        digital resources. YouSail’s Marine Diesel Resource applies that work to
         one of boating’s most technical and consequential subjects.
       </p>
       <a class="text-arrow" href="/about/gabriel-machuret/">Read Gabriel’s story <span aria-hidden="true">→</span></a>
@@ -139,7 +139,7 @@ const page = {
 
   <h2 id="the-yousail-network">The YouSail network</h2>
   <p>
-    YouSail’s Marine Diesel Engine Guide sits alongside a growing collection of
+    YouSail’s Marine Diesel Resource sits alongside a growing collection of
     practical Australian boating resources. The network covers marinas, sailing
     schools, courses, clubs, charters, sails and other parts of life on the water.
   </p>
@@ -153,7 +153,7 @@ const page = {
     If you represent a marine brand, maintain engines professionally, have a
     primary source we should review or have found a factual error, we would like
     to hear from you. Use our <a href="/contact/">contact form</a> or email
-    <a href="mailto:gabriel@yousail.com.au">gabriel@yousail.com.au</a>.
+    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
   </p>
   <p class="about-close">
     For the wider Australian sailing project, visit

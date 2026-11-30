@@ -7,6 +7,7 @@ import NetworkSupporters from '../components/NetworkSupporters.astro';
 import { allPages } from '../lib/content.js';
 import { seoTitle } from '../lib/extract.js';
 import BrandRail from '../components/BrandRail.astro';
+import LinkCard from '../components/LinkCard.astro';
 
 const canonical = `${site.domain}/`;
 const hasPublishedPages = allPages.some((page) => page.indexable);
@@ -47,26 +48,26 @@ const symptomQuestions = [
   ] },
 ];
 
-const PILLARS = [
-  { url: '/marine-engine-problems/', t: 'Something is wrong',
-    d: 'Start from the symptom. Likely causes ranked by how often they turn out to be the answer — and whether it is safe to keep going.' },
-  { url: '/costs/', t: 'What drives the cost',
-    d: 'Understand the labour, access, haul-out and parts variables behind a quote. We publish price ranges only after documenting their sources and assumptions.' },
-  { url: '/services/', t: 'What the job involves',
-    d: 'Impellers, heat exchangers, exhaust elbows, gearboxes, repowers. What each job actually is and how to tell a complete quote from a cheap one.' },
-  { url: '/marine-diesel-engines/', t: 'How marine diesels work',
-    d: 'Raw water cooling, wet exhaust, electrochemical corrosion, and the months of idle time that cause most failures.' },
-  { url: '/engine-brands/', t: 'Your engine',
-    d: 'Volvo Penta, Yanmar, Cummins, Caterpillar — and the Kubota blocks under Beta, Nanni and Solé.' },
-  { url: '/find-a-marine-mechanic/', t: 'Find a mechanic',
-    d: 'Which trade does which job, what to ask before booking, and provider details where the current directory feed confirms them.' },
+const resources = [
+  { url: '/marine-engine-problems/', title: 'Troubleshoot a fault',
+    description: 'Look up an alarm, starting problem, loss of power, smoke or a cooling fault.' },
+  { url: '/guides/marine-diesel-maintenance-checklist/', title: 'Plan maintenance',
+    description: 'Build a service routine around engine hours, elapsed time and your model’s manual.' },
+  { url: '/engine-brands/', title: 'Identify your engine',
+    description: 'Find the engine’s model and serial number. Record the gearbox or saildrive plate separately before ordering parts.' },
+  { url: '/services/', title: 'Understand a repair',
+    description: 'See what’s involved in common jobs, from impellers and exhaust elbows to gearboxes and repowers.' },
+  { url: '/costs/', title: 'Compare a repair quote',
+    description: 'Compare the same scope across quotes. Look for labour, parts, haul-out and testing after installation.' },
+  { url: '/find-a-marine-mechanic/', title: 'Find local help',
+    description: 'Choose the right marine trade and prepare the details a mechanic needs before you call.' },
 ];
 
 const locations = allPages.filter((p) => p.pageType === 'city-hub');
 const services = allPages.filter((p) => p.pageType === 'service-national');
 const featuredServices = services.slice(0, 12);
 const socialImage = new URL(site.socialImage, site.domain).href;
-const homeTitle = 'Marine Diesel Troubleshooting & Repair Australia | YouSail';
+const homeTitle = `${site.name} | Australian Engine Guides & Repair Help`;
 
 const jsonld = {
   '@context': 'https://schema.org',
@@ -95,7 +96,7 @@ const jsonld = {
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="en_AU" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={homeTitle} />
+    <meta property="og:site_name" content={site.name} />
     <meta property="og:image" content={socialImage} />
     <meta property="og:image:alt" content="Marine diesel engine installed in a yacht engine bay" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -113,21 +114,23 @@ const jsonld = {
       <section class="hero deep-band">
        <div class="hero-inner">
         <div class="hero-main">
-          <h1>Marine diesel <em>troubleshooting</em></h1>
+          <h1>Marine Diesel <em>Resource</em></h1>
           <p class="hero-lede">
-            Start with the symptom, understand what affects the repair quote,
-            and find a mechanic who knows your engine.
+            Practical guides for Australian boat owners. Learn what a symptom can tell you,
+            what to record and how to prepare for a conversation with a marine mechanic.
           </p>
           <div class="hero-actions">
-            <a class="hero-action" href="#triage-h">Find my engine symptom</a>
-            <a class="hero-action hero-action--secondary" href="/find-a-marine-mechanic/">Find a mechanic</a>
+            <a class="hero-action" href="#resource-library">Browse resources</a>
+            <a class="hero-action hero-action--secondary" href="#triage-h">Find my engine symptom</a>
           </div>
           <ul class="hero-proof" aria-label="About this guide">
             <li>Independent advice</li><li>Australian waters</li><li>Safety guidance</li>
           </ul>
         </div>
-        {site.heroFigure && <img class="hero-photo" src={site.heroFigure.src}
-          alt={site.heroFigure.alt} width="1672" height="941" fetchpriority="high" />}
+        {site.heroFigure && <picture class="hero-photo">
+          {site.heroFigure.mobileSrc && <source media="(max-width: 37.999rem)" srcset={site.heroFigure.mobileSrc} width="677" height="941" />}
+          <img src={site.heroFigure.src} alt={site.heroFigure.alt} width="1672" height="941" fetchpriority="high" />
+        </picture>}
        </div>
        <aside class="hero-guides" aria-label="Featured guides">
          <a href="/marine-engine-problems/">
@@ -135,10 +138,10 @@ const jsonld = {
            <span>Find the next check for lost cooling water, hard starting, overheating, smoke and other common faults.</span>
            <span class="hero-guide-link">Browse the fault guides →</span>
          </a>
-         <a href="/costs/">
-           <strong>What affects a repair quote?</strong>
-           <span>Know what to ask about labour, parts, marina access and haul-out before you book.</span>
-           <span class="hero-guide-link">Understand the quote →</span>
+         <a href="/guides/marine-diesel-maintenance-checklist/">
+           <strong>Build a maintenance routine</strong>
+           <span>Use the checklist to plan service work, keep records and check what’s due before the next trip.</span>
+           <span class="hero-guide-link">Open the maintenance checklist →</span>
          </a>
        </aside>
       </section>
@@ -164,25 +167,18 @@ const jsonld = {
         <p><strong>Safety first</strong><span>Clear stop-now warnings before troubleshooting.</span></p>
       </section>
 
-      {/* Six identical rounded cards in a 2-up grid was the most generic thing
-          on this page, and it flattened urgency: "Something is wrong" looked
-          exactly like "How marine diesels work". A numbered register borrows
-          the drawing-sheet index the subject already uses, and lets the first
-          two entries carry visible weight. */}
-      <ol class="register wrap">
-        {PILLARS.map((p, i) => (
-          <li>
-            <a href={p.url}>
-              <span class="n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-              <span class="body">
-                <span class="t">{p.t}</span>
-                <span class="d">{p.d}</span>
-              </span>
-              <span class="go" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-        ))}
-      </ol>
+      <section class="resource-library wrap" aria-labelledby="resource-library">
+        <h2 id="resource-library">What do you need help with?</h2>
+        <div class="resource-library__grid">
+          {resources.map(({ url, title, description }) => (
+            <LinkCard href={url} variant="guide">
+              <strong>{title}</strong>
+              <span>{description}</span>
+            </LinkCard>
+          ))}
+        </div>
+        <p><a href="/marine-diesel-engines/">Learn how marine diesels work <span aria-hidden="true">→</span></a></p>
+      </section>
 
       <section class="field-notes wrap" aria-labelledby="field-notes-h">
         <div class="field-notes-head">
@@ -190,7 +186,7 @@ const jsonld = {
             <p class="kicker">From the engine bay</p>
             <h2 id="field-notes-h">Marine diesel cooling and condition checks</h2>
           </div>
-          <p>Cooling and condition checks prevent a small warning sign becoming a tow, a rebuild or a flooded cylinder.</p>
+          <p>On an engine with a wet exhaust, a change in the usual discharge can be an early sign of reduced raw-water flow. The cooling guide traces the water path and explains when to shut down.</p>
         </div>
         <div class="feature-grid">
           <a class="feature-card" href="/marine-engine-problems/no-water-from-exhaust/">
@@ -208,15 +204,15 @@ const jsonld = {
         <div class="system-map-copy">
           <p class="kicker">Engine system map</p>
           <h2 id="system-map-h">Marine diesel fault diagnosis by system</h2>
-          <p>A marine diesel is a chain of connected systems. Start where the symptom appears, then move one system at a time.</p>
+          <p>Start with what changed. If the starter turns the engine but it never fires, that is a different fault from a starter that does not turn at all. Use the symptom guides to narrow the possibilities and record what you observed before replacing parts.</p>
         </div>
-        <ol>
-          <li><a href="/marine-engine-problems/marine-fuel-starvation/"><span>01</span><strong>Fuel</strong><small>Tank → filters → pump</small></a></li>
-          <li><a href="/marine-engine-problems/marine-engine-black-smoke/"><span>02</span><strong>Air & combustion</strong><small>Intake → cylinders → load</small></a></li>
-          <li><a href="/guides/how-marine-diesel-cooling-works/"><span>03</span><strong>Cooling</strong><small>Seacock → pump → exchanger</small></a></li>
-          <li><a href="/marine-engine-problems/blocked-exhaust-elbow/"><span>04</span><strong>Wet exhaust</strong><small>Elbow → waterlock → outlet</small></a></li>
-          <li><a href="/services/marine-gearbox-service/"><span>05</span><strong>Drive</strong><small>Gearbox → shaft → propeller</small></a></li>
-        </ol>
+        <ul role="list">
+          <li><a href="/marine-engine-problems/marine-fuel-starvation/"><strong>Fuel</strong><small>Why a restriction may show up under load</small></a></li>
+          <li><a href="/marine-engine-problems/marine-engine-black-smoke/"><strong>Air & combustion</strong><small>What black smoke can tell you</small></a></li>
+          <li><a href="/guides/how-marine-diesel-cooling-works/"><strong>Cooling</strong><small>How raw water removes heat from coolant</small></a></li>
+          <li><a href="/marine-engine-problems/blocked-exhaust-elbow/"><strong>Wet exhaust</strong><small>Where cooling water joins the exhaust</small></a></li>
+          <li><a href="/services/marine-gearbox-service/"><strong>Drive</strong><small>How power gets from the engine to the propeller</small></a></li>
+        </ul>
       </section>
 
       <section class="workshop-library wrap" aria-labelledby="workshop-library-h">

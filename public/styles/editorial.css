@@ -63,7 +63,7 @@
 .howto-for a:hover { text-decoration: underline; }
 /* YouSail-governed provider directory */
 .provider-directory { margin: var(--space-4rem) auto 0; max-width: 1180px; padding: var(--space-2rem) var(--space-1-25rem); }
-.provider-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: var(--space-1-25rem); margin-top: var(--space-1-5rem); }
+.provider-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); gap: var(--space-1-25rem); margin-top: var(--space-1-5rem); }
 .provider-card { border: var(--border-1px) solid var(--palette-rgba-10-55-67-18); background: var(--palette-white); }
 .provider-card__media { min-height: 150px; display: grid; place-items: center; background: var(--palette-provider-media); padding: var(--space-1rem); text-decoration: none; font-size: var(--type-size-3rem); font-weight: var(--type-weight-800); }
 .provider-card__media img { width: 100%; height: 130px; object-fit: contain; }
