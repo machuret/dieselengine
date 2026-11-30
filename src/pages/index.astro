@@ -127,8 +127,10 @@ const jsonld = {
             <li>Independent advice</li><li>Australian waters</li><li>Safety guidance</li>
           </ul>
         </div>
-        {site.heroFigure && <img class="hero-photo" src={site.heroFigure.src}
-          alt={site.heroFigure.alt} width="1672" height="941" fetchpriority="high" />}
+        {site.heroFigure && <picture class="hero-photo">
+          {site.heroFigure.mobileSrc && <source media="(max-width: 37.999rem)" srcset={site.heroFigure.mobileSrc} width="677" height="941" />}
+          <img src={site.heroFigure.src} alt={site.heroFigure.alt} width="1672" height="941" fetchpriority="high" />
+        </picture>}
        </div>
        <aside class="hero-guides" aria-label="Featured guides">
          <a href="/marine-engine-problems/">

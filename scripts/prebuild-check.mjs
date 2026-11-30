@@ -116,11 +116,14 @@ for (const [file, body] of bodies) {
 // template, so the href sweep below cannot see it. Check it here: a hero image
 // that 404s is more damaging than no hero image.
 if (site.heroFigure) {
-  const { src, alt, caption } = site.heroFigure;
+  const { src, mobileSrc, alt, caption } = site.heroFigure;
   if (!src || !alt || !caption) {
     errors.push('site.config heroFigure needs src, alt and caption');
   } else if (!existsSync(join('public', src))) {
     errors.push(`site.config heroFigure.src ${src} is not in public/`);
+  }
+  if (mobileSrc && !existsSync(join('public', mobileSrc))) {
+    errors.push(`site.config heroFigure.mobileSrc ${mobileSrc} is not in public/`);
   }
 }
 

@@ -10,11 +10,10 @@ body {
   background: var(--color-canvas);
   color: var(--color-text);
   font-family: var(--font-family-body);
-  font-size: var(--type-size-1-0625rem);
-  line-height: var(--type-leading-1-7);
+  font-size: var(--type-body);
+  line-height: var(--type-body-leading);
   -webkit-font-smoothing: antialiased;
 }
-@media (min-width: 48rem) { body { font-size: var(--type-size-1-125rem); } }
 
 a { color: var(--color-link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--color-link-hover); }
