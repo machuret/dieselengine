@@ -1,6 +1,7 @@
 ---
 import site from '../../site.config.json' with { type: 'json' };
 import Masthead from '../components/Masthead.astro';
+import SiteStyles from '../components/SiteStyles.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 ---
 <!doctype html>
@@ -12,12 +13,12 @@ import SiteFooter from '../components/SiteFooter.astro';
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="robots" content="noindex, follow" />
     <meta name="theme-color" content="#0d6273" />
-    <link rel="stylesheet" href="/styles.css" />
+    <SiteStyles />
   </head>
   <body>
     <Masthead />
     <main id="main">
-      <section class="hero">
+      <section class="not-found">
         <h1>That page isn't here.</h1>
         <p>It may have moved, or it may never have existed. Try one of these.</p>
       </section>

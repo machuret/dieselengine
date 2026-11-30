@@ -1,5 +1,6 @@
 ---
 import { providers, providerLocation } from '../lib/providers.js';
+import LinkCard from './LinkCard.astro';
 const { page } = Astro.props;
 const state = page.geo?.state;
 const text = `${page.title} ${page.primaryKeyword ?? ''}`.toLowerCase();
@@ -16,7 +17,15 @@ const eligible = Boolean(state || page.pageType === 'service-national' || page.p
     <p class="eyebrow">Provider directory</p>
     <h2 id="provider-matches-title">{matches.length ? 'Potentially relevant providers' : 'Find an appropriately matched provider'}</h2>
     {matches.length
-      ? <div class="path-cards">{matches.map((provider) => <a href={`/providers/${provider.slug}/`}><strong>{provider.name}</strong><span>{providerLocation(provider)}</span><small>Matched by {state && provider.state === state ? 'service area' : 'listed service'}—confirm exact model capability →</small></a>)}</div>
+      ? <div class="path-cards">
+          {matches.map((provider) => (
+            <LinkCard href={`/providers/${provider.slug}/`}>
+              <strong>{provider.name}</strong>
+              <span>{providerLocation(provider)}</span>
+              <small>Matched by {state && provider.state === state ? 'service area' : 'listed service'}—confirm exact model capability →</small>
+            </LinkCard>
+          ))}
+        </div>
       : <p>We do not yet have enough verified listing detail to claim a direct match for this page. Search the directory, then confirm the exact engine model, work scope, qualifications, insurance and travel area with the business.</p>}
     <p><a class="text-cta" href="/find-a-marine-mechanic/">Open the marine mechanic directory →</a></p>
   </section>

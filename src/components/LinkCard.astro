@@ -1,0 +1,56 @@
+---
+interface Props {
+  href: string;
+  variant?: 'path' | 'guide' | 'supplier';
+}
+
+const { href, variant = 'path' } = Astro.props;
+---
+<a href={href} class="link-card" data-variant={variant}><slot /></a>
+
+<style>
+  .link-card {
+    display: grid;
+    border: var(--border-1px) solid var(--color-border);
+    border-radius: var(--radius-medium);
+    background: var(--color-surface);
+    color: var(--color-heading);
+    text-decoration: none;
+  }
+  .link-card:is(:hover, :focus-visible) {
+    border-color: var(--color-link);
+    background: var(--color-tint);
+  }
+  .link-card[data-variant="path"] {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 5rem;
+    gap: var(--space-0-75rem);
+    padding: var(--space-0-95rem) var(--space-1rem);
+    transition: border-color var(--motion-time-0-15s), background-color var(--motion-time-0-15s), transform var(--motion-time-0-15s);
+  }
+  .link-card[data-variant="path"]:hover { transform: translateY(-1px); }
+  .link-card[data-variant="guide"] {
+    gap: var(--space-0-28rem);
+    padding: var(--space-1rem);
+    color: inherit;
+  }
+  .link-card[data-variant="supplier"] {
+    align-content: start;
+    gap: var(--space-0-35rem);
+    min-height: 13rem;
+    padding: var(--space-1-2rem);
+    border-radius: var(--radius-large);
+    color: var(--color-text);
+    transition: border-color var(--motion-time-0-15s), box-shadow var(--motion-time-0-15s), transform var(--motion-time-0-15s);
+  }
+  .link-card[data-variant="supplier"]:hover {
+    background: var(--color-surface);
+    box-shadow: var(--shadow-supplier-hover);
+    transform: translateY(-2px);
+  }
+  @media (max-width: 38rem) {
+    .link-card[data-variant="supplier"] { min-height: 0; }
+  }
+</style>

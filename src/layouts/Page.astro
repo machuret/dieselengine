@@ -1,5 +1,6 @@
 ---
 import NetworkSupporters from "../components/NetworkSupporters.astro";
+import SiteStyles from '../components/SiteStyles.astro';
 import site from '../../site.config.json' with { type: 'json' };
 import { seoTitle } from '../lib/extract.js';
 import Masthead from '../components/Masthead.astro';
@@ -197,7 +198,7 @@ const jsonld = {
     <meta name="twitter:image" content={socialImage} />
     <meta name="twitter:image:alt" content={socialImageAlt} />
     <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
-    <link rel="stylesheet" href="/styles.css" />
+    <SiteStyles scope="article" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>

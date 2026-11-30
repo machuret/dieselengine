@@ -1,6 +1,7 @@
 ---
 import site from '../../site.config.json' with { type: 'json' };
 import Masthead from '../components/Masthead.astro';
+import SiteStyles from '../components/SiteStyles.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import NetworkSupporters from '../components/NetworkSupporters.astro';
 import { allPages } from '../lib/content.js';
@@ -102,9 +103,9 @@ const jsonld = {
     <meta name="twitter:description" content={site.description} />
     <meta name="twitter:image" content={socialImage} />
     <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
-    <link rel="stylesheet" href="/styles.css" />
+    <SiteStyles scope="home" />
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip" href="#main">Skip to content</a>
     <Masthead />
 

@@ -1,4 +1,5 @@
 ---
+import LinkCard from '../../components/LinkCard.astro';
 import Page from '../../layouts/Page.astro';
 import { editorialGuides } from '../../data/editorial-guides.js';
 import site from '../../../site.config.json' with { type: 'json' };
@@ -60,7 +61,7 @@ const page = {
   <section class="related-paths" aria-labelledby="related-paths-title">
     <h2 id="related-paths-title">Continue with the right next step</h2>
     <div class="path-cards">
-      {guide.links.map(([label, url]) => <a href={url}><strong>{label}</strong><span aria-hidden="true">→</span></a>)}
+      {guide.links.map(([label, url]) => <LinkCard href={url}><strong>{label}</strong><span aria-hidden="true">→</span></LinkCard>)}
     </div>
   </section>
 

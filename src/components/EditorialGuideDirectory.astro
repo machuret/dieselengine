@@ -1,5 +1,6 @@
 ---
 import { editorialGuides } from '../data/editorial-guides.js';
+import LinkCard from './LinkCard.astro';
 ---
 <section class="guide-directory" aria-labelledby="guide-directory-title">
   <div class="brand-directory-head">
@@ -9,11 +10,11 @@ import { editorialGuides } from '../data/editorial-guides.js';
   </div>
   <div class="guide-directory__grid">
     {editorialGuides.map((guide) => (
-      <a href={`/guides/${guide.slug}/`}>
+      <LinkCard href={`/guides/${guide.slug}/`} variant="guide">
         <span>{guide.intent}</span>
         <strong>{guide.title}</strong>
         <small>{guide.description}</small>
-      </a>
+      </LinkCard>
     ))}
   </div>
 </section>

@@ -1,0 +1,37 @@
+/* The editorial pages pair a book face with the existing instrument labels. */
+.prose > h1, .prose > h2 {
+  font-family: var(--font-family-editorial);
+  font-weight: var(--type-weight-500);
+  text-wrap: balance;
+}
+.prose > h1 {
+  max-width: 23ch;
+  font-size: clamp(var(--type-size-2-35rem), var(--type-size-4-7vw), var(--type-size-3-8rem));
+  letter-spacing: var(--type-tracking-negative-045em);
+  line-height: var(--type-leading-1-04);
+}
+.prose > h1::before {
+  content: ""; display: block; width: 3rem;
+  border-top: var(--border-3px) solid var(--color-link); margin-bottom: var(--space-1rem);
+}
+.prose > h2 {
+  border-top: var(--border-1px) solid var(--color-border); padding-top: var(--space-0-8em);
+  font-size: clamp(var(--type-size-1-55rem), var(--type-size-2-8vw), var(--type-size-2-15rem));
+}
+.prose > p { line-height: var(--type-leading-1-72); }
+@media (max-width: 43.99rem) {
+  .prose > h2 { margin-top: var(--space-2-25rem); }
+}
+
+.article-cover {
+  margin: 0 calc(-1 * var(--layout-gutter)) var(--space-2rem); padding-bottom: clamp(var(--space-2rem), var(--space-5vw), var(--space-4rem));
+  color: var(--palette-white); background: var(--gradient-article-cover);
+}
+.article-cover--compact { padding-bottom: var(--space-1-5rem); }
+.article-cover .breadcrumb { border: 0; color: var(--palette-cover-breadcrumb); }
+.article-cover .breadcrumb a { color: var(--palette-cover-breadcrumb); }
+.article-cover > h1 {
+  margin: 0 auto; max-width: 72rem; padding: 0 var(--layout-gutter); color: var(--palette-white); text-wrap: balance;
+  font-size: clamp(var(--type-size-2-15rem), var(--type-size-5vw), var(--type-size-4rem)); line-height: var(--type-leading-1-06); letter-spacing: var(--type-tracking-negative-045em);
+}
+@media print { .article-cover, .article-cover > h1 { background: var(--palette-white); color: var(--palette-black); } }

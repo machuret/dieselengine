@@ -1,4 +1,5 @@
 ---
+import LinkCard from '../../components/LinkCard.astro';
 import Page from '../../layouts/Page.astro';
 import { providers, providerLocation } from '../../lib/providers.js';
 import site from '../../../site.config.json' with { type: 'json' };
@@ -79,13 +80,13 @@ const page = {
   <p>For an active fault, record alarms, temperature, rpm, smoke colour and when the symptom occurs. Do not restart an engine after loss of cooling water, oil-pressure alarm, fuel spray or suspected internal water entry.</p>
 
   {similar.length > 0 && (
-    <section class="related-paths"><h2>Similar providers</h2><div class="path-cards">{similar.map((item) => <a href={`/providers/${item.slug}/`}><strong>{item.name}</strong><span>{providerLocation(item)} →</span></a>)}</div></section>
+    <section class="related-paths"><h2>Similar providers</h2><div class="path-cards">{similar.map((item) => <LinkCard href={`/providers/${item.slug}/`}><strong>{item.name}</strong><span>{providerLocation(item)} →</span></LinkCard>)}</div></section>
   )}
 
   <div class="path-cards provider-related">
-    <a href="/guides/how-to-choose-a-marine-mechanic/"><strong>How to choose a mechanic</strong><span>→</span></a>
-    <a href="/costs/"><strong>Compare marine diesel costs</strong><span>→</span></a>
-    <a href="/guides/marine-diesel-troubleshooting-flowchart/"><strong>Prepare useful fault evidence</strong><span>→</span></a>
+    <LinkCard href="/guides/how-to-choose-a-marine-mechanic/"><strong>How to choose a mechanic</strong><span>→</span></LinkCard>
+    <LinkCard href="/costs/"><strong>Compare marine diesel costs</strong><span>→</span></LinkCard>
+    <LinkCard href="/guides/marine-diesel-troubleshooting-flowchart/"><strong>Prepare useful fault evidence</strong><span>→</span></LinkCard>
   </div>
   <p class="provider-source">Business facts are maintained by <a href={provider.yousailUrl} rel="noopener noreferrer">YouSail ↗</a>. A directory listing is not an endorsement. Confirm qualifications, insurance, availability and scope directly.</p>
 

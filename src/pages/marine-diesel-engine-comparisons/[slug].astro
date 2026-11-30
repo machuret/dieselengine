@@ -1,4 +1,5 @@
 ---
+import LinkCard from '../../components/LinkCard.astro';
 import Page from '../../layouts/Page.astro';
 import SourcePanel from '../../components/SourcePanel.astro';
 import { engineComparisons } from '../../data/engine-comparisons.js';
@@ -238,9 +239,9 @@ const marineEngineName = (brand) => /\bMarine$/i.test(brand) ? `${brand} Engine`
     <h2 id="more-comparisons-title">More marine engine comparisons</h2>
     <div class="path-cards">
       {otherComparisons.map((item) => (
-        <a href={`/marine-diesel-engine-comparisons/${item.slug}/`}>
+        <LinkCard href={`/marine-diesel-engine-comparisons/${item.slug}/`}>
           <strong>{item.shortTitle}</strong><span aria-hidden="true">→</span>
-        </a>
+        </LinkCard>
       ))}
     </div>
   </section>

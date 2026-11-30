@@ -1,4 +1,5 @@
 ---
+import LinkCard from '../../components/LinkCard.astro';
 import Page from '../../layouts/Page.astro';
 import { supplierPages } from '../../data/supplier-pages.js';
 import site from '../../../site.config.json' with { type: 'json' };
@@ -40,6 +41,6 @@ const page = {
   <aside class="editorial-tip"><p class="kicker">Quote check</p><p>A useful quote names the exact product, included fittings, lead time, freight, tax, warranty party and exclusions. “To suit” is not a compatibility record.</p></aside>
 
   <h2 id="related-guides">Related guides</h2>
-  <div class="path-cards">{supplier.links.map(([label, url]) => <a href={url}><strong>{label}</strong><span aria-hidden="true">→</span></a>)}</div>
+  <div class="path-cards">{supplier.links.map(([label, url]) => <LinkCard href={url}><strong>{label}</strong><span aria-hidden="true">→</span></LinkCard>)}</div>
   <p class="source-note">Manufacturer names and marks are used only to identify equipment. Check current product, warranty and dealer information with the manufacturer or authorised Australian distributor.</p>
 </Page>

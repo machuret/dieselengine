@@ -4,14 +4,21 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/prebuild-check.mjs && astro build && node scripts/postbuild-check.mjs && node scripts/seo-audit.mjs",
+    "build": "npm run check:styles && node scripts/prebuild-check.mjs && astro build && npm run check:styles -- --built && node scripts/postbuild-check.mjs && node scripts/seo-audit.mjs",
     "preview": "astro preview",
     "check": "python3 scripts/validate_content.py",
+    "check:styles": "node scripts/check-styles.mjs",
+    "test:styles": "node --test tests/style-policy.test.mjs",
     "sync:yousail": "node scripts/sync-yousail-providers.mjs",
     "test:sync": "node --test tests/yousail-sync.test.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.1",
     "astro": "^7.3.2"
+  },
+  "devDependencies": {
+    "css-tree": "3.2.1",
+    "parse5": "7.3.0",
+    "postcss": "8.5.28"
   }
 }

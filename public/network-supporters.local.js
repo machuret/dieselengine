@@ -37,22 +37,6 @@
     }
     return feeds.get(site);
   }
-  const css = `
-    :host{display:block;width:100%;font:inherit;color:inherit}*{box-sizing:border-box}
-    section{max-width:1200px;margin:0 auto;padding:32px 20px}h2{font:inherit;font-size:1.6rem;font-weight:700;margin:0}
-    .heading{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:24px}
-    .heading a{color:inherit;text-decoration:underline;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
-    ul{list-style:none;padding:0;margin:0;gap:20px}li{list-style:none;margin:0;padding:0;min-width:0}
-    .marquee{display:flex;overflow-x:auto;scrollbar-width:none;padding:4px 0 12px}.marquee::-webkit-scrollbar{display:none}.carousel{display:flex;flex:0 0 auto;min-width:100%;justify-content:space-around;padding-right:20px}.carousel li{flex:0 0 min(220px,80vw)}
-    .moving .carousel{animation:sponsor-scroll var(--sponsor-duration,40s) linear infinite}.marquee:hover .carousel,.marquee:focus-within .carousel{animation-play-state:paused}
-    @keyframes sponsor-scroll{to{transform:translateX(-100%)}}
-    @media(prefers-reduced-motion:reduce){.moving .carousel{animation:none}.copy{display:none}}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
-    .logo{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:16px;padding:20px;border:1px solid #cad2d9;border-radius:8px;background:#fff;color:#162c40;text-align:center;text-decoration:none;font-weight:600}
-    img{display:block;flex-shrink:0;width:100%;max-width:240px;height:100px;object-fit:contain}
-    a:focus-visible,.marquee:focus-visible{outline:3px solid #1475a8;outline-offset:4px}
-    p{line-height:1.6;margin:0}
-  `;
   function element(tag, text) { const node = document.createElement(tag); if (text) node.textContent = text; return node; }
   function webUrl(value) {
     try { const url = new URL(value); return ["https:", "http:"].includes(url.protocol) && !url.username && !url.password ? url.href : null; }
@@ -82,7 +66,10 @@
         this.presentation = mount;
       }
       const root = mount ? mount.attachShadow({ mode: "open" }) : this.shadowRoot || this.attachShadow({ mode: "open" });
-      root.replaceChildren(element("style", css));
+      const stylesheet = element("link");
+      stylesheet.rel = "stylesheet";
+      stylesheet.href = "/styles/supporters-widget.css";
+      root.replaceChildren(stylesheet);
       (carousel ? carouselEnabled(site).then((enabled) => enabled ? feed(site) : []) : feed(site)).then((sponsors) => {
         if (!this.isConnected || this.renderToken !== token) return;
         if (!sponsors.length && carousel) return;
@@ -122,7 +109,7 @@
         }
         root.append(section);
         if (carousel && list.children.length > 1) {
-          const measure = () => viewport.style.setProperty("--sponsor-duration", `${Math.max(20, list.scrollWidth / 25)}s`);
+          const measure = () => viewport.style.setProperty("--motion-sponsor-duration", `${Math.max(20, list.scrollWidth / 25)}s`);
           this.observer = new ResizeObserver(measure); this.observer.observe(viewport); measure();
         }
       }).catch(() => {
