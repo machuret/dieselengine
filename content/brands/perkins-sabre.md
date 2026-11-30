@@ -11,88 +11,57 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-11-30
 ---
 
 # Perkins and Sabre marine engines in Australia
 
-Perkins engines outlast the boats they were fitted to. That is the defining fact
-of owning one in Australia, and almost every decision follows from it.
+Start with the full engine serial number and any mariniser’s plate. They help identify
+the base engine and the equipment fitted for marine use. Photograph the gearbox plate
+separately when ordering drivetrain parts.
 
-## The families you will meet
+<span id="the-families-you-will-meet"></span>
 
-**4.108** — the small four-cylinder auxiliary behind a generation of cruising
-yachts. Mechanical, slow-turning, and frequently still running after forty
-years.
+## How to identify a Perkins or Sabre marine engine
 
-**4.236** — the larger relative, in bigger auxiliaries and small inboards.
+| Name on the plate | What it identifies | Where to check |
+| --- | --- | --- |
+| Perkins 4.108 | An older four-cylinder engine family sold for marine and other applications. | Use the full serial number to establish the build. Confirm the marine cooling and exhaust parts separately. |
+| Perkins 4.236 | A separate, larger four-cylinder engine family with a marine variant. | Use the 4.236 serial-number lookup and check the marine installation before comparing parts. |
+| Perkins M92B | A marine propulsion model with its own user guide and installation manual. | Perkins lists drawings for several gearboxes. Match the engine and gearbox plates before using a drawing. |
+| Perkins M135 | A model in the Perkins Range 4 marine line. | Look up M135 specifically. The shared M prefix does not establish parts or service compatibility with an M92B. |
+| Sabre or Perkins Sabre | Names found across several product lines. Perkins lists Sabre Engines, Perkins Range 4 and Perkins Sabre separately in its marine sales history. | Record the full model and both plates where fitted. The Sabre name alone does not identify the base engine or marine parts. |
 
-**M92B and M135** — later marine engines in cruising and light commercial use.
+[Perkins serial-number guide](https://shop.perkins.com/find-my-engine-number) ·
+[4.108 series](https://shop.perkins.com/engines/perkins-4108-series) ·
+[4.236 history](https://www.perkins.com/en_GB/company/heritage/products/perkins-4236.html) ·
+[Marine manuals](https://www.perkins.com/en_GB/products/sectors/marine/user-guides-manuals.html) ·
+[Perkins and Sabre marine product history](https://www.perkins.com/en_GB/campaigns/powernews/features/perkins-marine-launch-new-propulsion-range.html)
 
-**Sabre** marinised Perkins blocks, common in older British-influenced boats in
-the Australian fleet.
+## What to check on an older installation
 
-## What actually wears out
+Ask a marine mechanic to assess the engine under load and record the condition of the
+cooling and exhaust systems, wiring and instruments, fuel supply, mounts and alignment.
+Service records help distinguish recently replaced equipment from original equipment.
+If you are investigating smoke or hard starting, note when it happens and what work
+was done recently so the mechanic can choose the appropriate tests.
 
-On engines of this age the block is rarely the problem. What reaches the end of
-its life first, in rough order:
+## Compare repair, rebuild and repower quotes
 
-**The raw water circuit.** Decades of seawater through heat exchangers, coolers
-and pumps. Frequently repaired rather than renewed, and the repairs are
-themselves old.
+Ask the workshop to itemise the engine work separately from the cooling, exhaust,
+controls, mounting and drivetrain work. For a repower, ask what the quoted package
+includes and who handles installation, alignment and commissioning.
 
-**The exhaust system.** Mixing elbows and risers corrode from the inside on any
-wet exhaust. On a forty-year-old installation they may have been replaced twice
-or never.
-
-**The wiring loom and instrument panel.** Corroded connectors, added circuits,
-tape repairs and gauges that read approximately.
-
-**Engine mounts**, sagging and cracked, which takes alignment with them.
-
-**Injectors and the injection pump**, where starting difficulty and smoke
-usually originate.
-
-The engine itself often measures better than the things bolted to it.
-
-## The decision that matters
-
-On a forty-year-old Perkins the question is not whether you can get parts. It is
-whether the installation as a whole is worth continuing to support, because the
-exhaust, loom, panel, mounts and cooling circuit are all the same age as the
-engine and will present one at a time.
-
-Add those to a rebuild quote before comparing it with a repower — that is the
-comparison in [repower or rebuild](/guides/repower-vs-rebuild/), and these boats
-are the case it was written for.
-
-## Before you decide
-
-- **Compression or leak-down**, to establish what the engine actually is
-- **Oil analysis**, which is cheap relative to what it reveals
-- **A written list of everything else at end of life**, priced
-
-For who supplies parts and who works on these engines, see
-[Perkins and Sabre distributors](/distributors/perkins-sabre/).
+See [repower or rebuild](/guides/repower-vs-rebuild/) and
+[Perkins and Sabre parts and service](/distributors/perkins-sabre/).
 
 ## Frequently asked questions
 
-**How long do Perkins marine engines last?**
-Often longer than the rest of the installation. The block is rarely what ends
-the engine's life on these boats.
+**Where is the Perkins engine number?**
+Look for the metal identification plate on the engine block. Its position varies by
+family. Use Perkins’s plate-location guide and record every character.
 
-**What fails first on an old Perkins?**
-The raw water circuit and the exhaust, then the loom, panel and mounts.
-Injectors account for most starting and smoke complaints.
-
-**What is a Sabre marine engine?**
-Sabre marinised Perkins blocks for marine use. Common in older
-British-influenced boats.
-
-**Should I rebuild or repower?**
-Price everything else at end of life and add it to the rebuild side before
-comparing. That is what decides it on a boat this age.
-
-**What should I test before deciding?**
-Compression or leak-down and an oil analysis, plus a written list of the
-surrounding items that are due.
+**Can I order marine parts using the base engine number?**
+Use the complete serial number when asking for engine parts. For the heat exchanger,
+raw-water pump, mixing elbow or gearbox, provide any separate part numbers and photos
+so the supplier can identify the equipment actually fitted.

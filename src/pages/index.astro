@@ -5,17 +5,12 @@ import SiteFooter from '../components/SiteFooter.astro';
 import NetworkSupporters from '../components/NetworkSupporters.astro';
 import { allPages } from '../lib/content.js';
 import { seoTitle } from '../lib/extract.js';
-import { questionClusters } from '../lib/questions.js';
 import BrandRail from '../components/BrandRail.astro';
-import { editorialGuides } from '../data/editorial-guides.js';
-import { supplierPages } from '../data/supplier-pages.js';
-import { providers } from '../lib/providers.js';
 
 const canonical = `${site.domain}/`;
+const hasPublishedPages = allPages.some((page) => page.indexable);
 const primaryKeyword = 'marine diesel engines Australia';
 const searchIntent = 'Informational and commercial category';
-const ready = allPages.filter((p) => p.indexable).length;
-const publishedCount = ready + site.staticRoutes.length + questionClusters.length + editorialGuides.length + supplierPages.length + 1 + providers.length;
 
 // Ordered by urgency, then by how often people arrive with them.
 // Severity is data, not a CSS nth-child guess. Getting this wrong is the one
@@ -29,11 +24,26 @@ const TRIAGE = [
   { url: '/marine-engine-problems/saltwater-in-engine-oil/',
     q: 'Saltwater in the oil', a: 'Act within hours', sev: 'urgent' },
   { url: '/marine-engine-problems/marine-engine-loses-power/',
-    q: 'Loses power under load', a: 'Often the hull', sev: 'check' },
+    q: 'Loses power under load', a: 'Check load and fuel', sev: 'check' },
   { url: '/marine-engine-problems/marine-engine-black-smoke/',
-    q: 'Blowing black smoke', a: 'Usually overloaded', sev: 'check' },
+    q: 'Blowing black smoke', a: 'Check load and airflow', sev: 'check' },
   { url: '/marine-engine-problems/marine-engine-wont-start/',
-    q: "Won't start", a: 'Batteries or fuel', sev: 'check' },
+    q: "Won’t start", a: 'Does it crank?', sev: 'check' },
+];
+
+const symptomQuestions = [
+  { title: 'Starting and fuel', links: [
+    { label: 'Why does it crank but fail to start?', href: '/marine-engine-problems/cranks-but-wont-fire-marine/' },
+    { label: 'Why does it lose power under load?', href: '/marine-engine-problems/marine-engine-loses-power/' },
+  ] },
+  { title: 'Cooling and exhaust', links: [
+    { label: 'Why has water stopped coming out of the exhaust?', href: '/marine-engine-problems/no-water-from-exhaust/' },
+    { label: 'What causes white exhaust smoke?', href: '/marine-engine-problems/marine-engine-white-smoke/' },
+  ] },
+  { title: 'Alarms and vibration', links: [
+    { label: 'What should I do if oil pressure drops?', href: '/marine-engine-problems/marine-low-oil-pressure/' },
+    { label: 'What causes shaft vibration?', href: '/marine-engine-problems/shaft-vibration/' },
+  ] },
 ];
 
 const PILLARS = [
@@ -55,7 +65,7 @@ const locations = allPages.filter((p) => p.pageType === 'city-hub');
 const services = allPages.filter((p) => p.pageType === 'service-national');
 const featuredServices = services.slice(0, 12);
 const socialImage = new URL(site.socialImage, site.domain).href;
-const homeTitle = 'Marine Diesel Engine Guide | YouSail';
+const homeTitle = 'Marine Diesel Troubleshooting & Repair Australia | YouSail';
 
 const jsonld = {
   '@context': 'https://schema.org',
@@ -77,7 +87,7 @@ const jsonld = {
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="robots" content={ready > 0 ? 'index, follow' : 'noindex, follow'} />
+    <meta name="robots" content={hasPublishedPages ? 'index, follow' : 'noindex, follow'} />
     <meta name="theme-color" content="#0d6273" />
     <meta property="og:title" content={homeTitle} />
     <meta property="og:description" content={site.description} />
@@ -102,39 +112,22 @@ const jsonld = {
       <section class="hero deep-band">
        <div class="hero-inner">
         <div class="hero-main">
-          <p class="eyebrow"><span class="rule-dash" aria-hidden="true"></span>Independent · Australia · {publishedCount} pages</p>
-          <h1>Marine diesel engines in Australia</h1>
+          <p class="eyebrow">Australia’s independent marine diesel guide</p>
+          <h1>Marine diesel <em>troubleshooting</em></h1>
           <p class="hero-lede">
-            Independent Australian guides to marine diesels: what the symptom
-            means, what shapes the repair scope and cost, and how to find a
-            mechanic who knows your engine.
+            Start with the symptom, understand what affects the repair quote,
+            and find a mechanic who knows your engine.
           </p>
-          <a class="hero-action" href="#triage-h">Find my engine symptom <span aria-hidden="true">↓</span></a>
+          <div class="hero-actions">
+            <a class="hero-action" href="#triage-h">Find my engine symptom</a>
+            <a class="hero-action hero-action--secondary" href="/find-a-marine-mechanic/">Find a mechanic</a>
+          </div>
         </div>
         {site.heroFigure && <img class="hero-photo" src={site.heroFigure.src}
           alt={site.heroFigure.alt} width="1672" height="941" fetchpriority="high" />}
        </div>
-      <div class="publisher-spread wrap">
-          <p class="hero-note">
-            We don't work on boats and we don't sell parts. Nothing here is
-            trying to win your job.
-          </p>
-          <aside class="publisher-note" aria-label="Publisher clarification">
-            <img src="/yousail-banner-wide.webp" srcset="/yousail-editorial.webp 720w, /yousail-banner-wide.webp 2160w"
-              sizes="(max-width: 76rem) 100vw, 72rem" alt="" width="2160" height="720" loading="lazy" />
-            <div class="publisher-note-copy">
-              <p>Are you a lawyer visiting this website?</p>
-              <p>You’ve found YouSail. We’re not Marine Diesel Pty Ltd.</p>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-        {/* The most characteristic thing in this subject's world is triage:
-            most people arrive mid-problem. Let them start from the symptom
-            here rather than navigate to it. */}
         <aside class="triage symptom-index wrap" aria-labelledby="triage-h">
-          <h2 id="triage-h">Common marine diesel engine problems</h2>
+          <h2 id="triage-h">What is your engine doing?</h2>
           <ul>
             {TRIAGE.map((t) => (
               <li data-sev={t.sev}>
@@ -146,7 +139,9 @@ const jsonld = {
             ))}
           </ul>
           <p class="all"><a href="/marine-engine-problems/">All 35 symptoms <span aria-hidden="true">&rarr;</span></a></p>
+          <p class="all"><a href="/guides/emergency-engine-shutdown/">Emergency shutdown guidance <span aria-hidden="true">&rarr;</span></a></p>
         </aside>
+      </section>
 
       <section class="trust-strip wrap" aria-label="What you will find here">
         <p><strong>Independent advice</strong><span>No repair shop, parts sales or hidden pitch.</span></p>
@@ -239,6 +234,19 @@ const jsonld = {
 
       <BrandRail />
 
+      <section class="brand-rail wrap" aria-labelledby="symptom-questions">
+        <h2 id="symptom-questions">Common questions from boat owners</h2>
+        <div class="symptom-questions">
+          {symptomQuestions.map(({ title, links }) => (
+            <section>
+              <h3>{title}</h3>
+              <ul>{links.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}</ul>
+            </section>
+          ))}
+        </div>
+        <p><a href="/questions/">Browse all questions <span aria-hidden="true">→</span></a></p>
+      </section>
+
       <h2 class="section-head">Marine diesel mechanic guides by location</h2>
       <p class="section-sub">
         Compare local access, marina and mooring conditions, then use verified
@@ -252,7 +260,7 @@ const jsonld = {
 
       <h2 class="section-head">Marine diesel services and repairs</h2>
       <p class="section-sub">
-        What the work involves, when you need it, and what it should cost.
+        What the work involves, when you need it, and what affects the quote.
       </p>
       <ul class="chips wrap">
         {featuredServices.map((p) => (

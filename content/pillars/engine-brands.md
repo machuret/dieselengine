@@ -16,10 +16,9 @@ last_updated: 2026-09-09
 
 # Marine Diesel Engine Brands in Australia
 
-Your engine has a name of its own, and on a boat it is often not the name on the
-cover. A great many Australian yacht auxiliaries are Kubota industrial blocks
-wearing a Beta, Nanni, Craftsman or Solé badge — which matters enormously,
-because it widens your parts sources and your pool of mechanics.
+Start with the engine model and full serial number. A marine engine may use a
+base engine supplied by another manufacturer. The mariniser may have fitted
+its own cooling, exhaust or electrical parts, so identify those separately.
 
 Find the engine plate on the rocker cover or block. It will read something like
 `D2-55`, `3YM30`, `QSB 6.7` or `4JH4-TE`.
@@ -63,22 +62,25 @@ Use the same six checks on every profile:
 
 ## Inboard and sterndrive
 
-- **[Volvo Penta](/engine-brands/volvo-penta/)** — the dominant marine diesel
-  brand in Australia. D1 and D2 for sailing yachts, D3 to D8 for planing craft,
-  D11 and D13 above that, plus IPS pod drives and sterndrives.
-- **[Yanmar](/engine-brands/yanmar/)** — the sailboat auxiliary standard.
-  1GM10, 2YM and 3YM in yachts; 3JH, 4JH, 4LV and 6LY in powerboats.
+- **[Volvo Penta](/engine-brands/volvo-penta/)** covers yacht auxiliaries,
+  larger inboards, sterndrives and IPS pod packages. Record the drive or
+  gearbox details as well as the engine model.
+- **[Yanmar](/engine-brands/yanmar/)** has GM, YM, JH and larger LV and LY
+  propulsion families. Check the full model in the
+  [Yanmar marine engine finder](https://www.yanmar.com/marine/products/engines/search-engines/).
 - **Mercruiser and Mercury Diesel** — sterndrive
   diesel packages, TDI 3.0 and 4.2.
-- **Perkins and Sabre Marine** — long-serving
-  in older Australian boats; still very well supported.
+- **[Perkins and Sabre Marine](/engine-brands/perkins-sabre/)** covers
+  older 4.108 and 4.236 families and marine models including the M92B and M135.
+  Check parts availability against the complete serial number.
 - **[Isuzu Marine](/engine-brands/isuzu-marine/)** ·
   **[Iveco / FPT Marine](/engine-brands/iveco-fpt-marine/)** ·
   **[Hyundai SeasAll](/engine-brands/hyundai-seasall/)**
 
 ## Sailing yacht auxiliaries
 
-Small, lightly loaded, and typically damaged by neglect rather than use.
+For a yacht auxiliary, compare fit, drive compatibility and access to regular
+service points.
 
 - **[Beta Marine](/engine-brands/beta-marine/)** — Kubota-based; a very common
   repower choice for cruising yachts.

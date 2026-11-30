@@ -1,13 +1,11 @@
 ---
 import { allPages } from '../lib/content.js';
-import { brandMarkFor, brandSlug } from '../lib/brand-marks.js';
-import BrandMark from './BrandMark.astro';
+import { brandNameFor } from '../lib/brand-marks.js';
 
 const brands = allPages
   .filter((page) => page.indexable && page.pageType === 'brand-hub')
-  .map((page) => ({ page, mark: brandMarkFor(page.url), slug: brandSlug(page.url) }))
-  .filter(({ mark }) => mark)
-  .sort((a, b) => a.mark.name.localeCompare(b.mark.name));
+  .map((page) => ({ page, name: brandNameFor(page.url) ?? page.title }))
+  .sort((a, b) => a.name.localeCompare(b.name, 'en-AU'));
 
 const groups = [
   {
@@ -40,11 +38,10 @@ const groups = [
       <h3>{group.title}</h3>
       <p>{group.description}</p>
       <ul>
-        {group.items.map(({ page, mark, slug }) => (
+        {group.items.map(({ page, name }) => (
           <li>
-            <a href={page.url} aria-label={`Open the ${mark.name} guide`}>
-              <BrandMark slug={slug} compact={true} />
-              <span>{mark.name}</span>
+            <a href={page.url}>
+              <span>{name}</span>
               <span aria-hidden="true">→</span>
             </a>
           </li>
@@ -52,5 +49,15 @@ const groups = [
       </ul>
     </div>
   ))}
-  <p class="brand-trademark-note">Manufacturer marks are shown for identification. Each mark remains the property of its respective owner.</p>
+  <div class="brand-directory__group">
+    <h3>Manufacturer catalogues</h3>
+    <p>Use these direct references for technical details and ask the manufacturer about service coverage in your area.</p>
+    <ul>
+      <li><a href="https://baudouin.com/engine_product-category/marine-propulsion-engines/"><span>Baudouin marine propulsion</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://coxmarine.com/about-cox/"><span>Cox Marine diesel outboards</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.mhi.com/business/products-services/ships-ocean/marine-engine-propulsion-equipment"><span>Mitsubishi Heavy Industries marine engines</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.oxemarine.com/about"><span>OXE Marine diesel outboards</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.wartsila.com/marine"><span>Wärtsilä commercial marine engines</span><span aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
 </section>

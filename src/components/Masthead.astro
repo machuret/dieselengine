@@ -2,7 +2,7 @@
 import site from '../../site.config.json' with { type: 'json' };
 ---
 <header class="site">
-  <div class="brand" aria-label="YouSail, publisher of the Marine Diesel Engine Guide">
+  <div class="brand" aria-label="Marine Diesel Troubleshooting, published by YouSail">
     {/* A propeller-and-water mark: specific to marine, no anchors or rope. */}
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <circle cx="12" cy="12" r="2.1" fill="currentColor" />
@@ -15,9 +15,9 @@ import site from '../../site.config.json' with { type: 'json' };
       <path d="M2 21c1.6 0 1.6-1.2 3.2-1.2S6.8 21 8.4 21s1.6-1.2 3.2-1.2S13.2 21 14.8 21s1.6-1.2 3.2-1.2S19.6 21 22 21"
             stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".45" />
     </svg>
-    <a class="brand-publisher" href={site.publisherUrl}>YouSail</a>
+    <a class="brand-guide" href="/">Marine Diesel Troubleshooting</a>
     <span class="brand-divider" aria-hidden="true">|</span>
-    <a class="brand-guide" href="/">Marine Diesel Engine Guide</a>
+    <a class="brand-publisher" href={site.publisherUrl}>YouSail</a>
   </div>
   <div class="nav-menu">
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
@@ -49,7 +49,7 @@ import site from '../../site.config.json' with { type: 'json' };
   });
   document.querySelectorAll<HTMLDetailsElement>('.nav-group').forEach((group) => {
     group.addEventListener('toggle', () => {
-      if (!group.open || window.matchMedia('(max-width: 82rem)').matches) return;
+      if (!group.open || window.matchMedia('(max-width: 64rem)').matches) return;
       document.querySelectorAll<HTMLDetailsElement>('.nav-group[open]').forEach((other) => {
         if (other !== group) other.open = false;
       });

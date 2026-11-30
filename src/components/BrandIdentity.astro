@@ -1,14 +1,12 @@
 ---
-import BrandMark from './BrandMark.astro';
-import { brandMarkFor, brandSlug } from '../lib/brand-marks.js';
+import { brandNameFor } from '../lib/brand-marks.js';
 
 const { page } = Astro.props;
-const slug = brandSlug(page.url);
-const mark = brandMarkFor(page.url);
+const name = brandNameFor(page.url);
 ---
-{mark && (
-  <div class="brand-identity" aria-label={`${mark.name} brand`}>
-    <BrandMark slug={slug} />
-    <p><span>Brand guide</span>Independent ownership, service and support information</p>
-  </div>
+{name && (
+  <p class="brand-identity">
+    <a href="/engine-brands/">Engine brand directory</a>
+    <span aria-hidden="true"> / </span>{name}
+  </p>
 )}
