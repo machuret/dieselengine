@@ -54,11 +54,11 @@ const resources = [
   { url: '/guides/marine-diesel-maintenance-checklist/', title: 'Plan maintenance',
     description: 'Build a service routine around engine hours, elapsed time and your model’s manual.' },
   { url: '/engine-brands/', title: 'Identify your engine',
-    description: 'Browse engine, saildrive and gearbox guides by manufacturer and model family.' },
+    description: 'Find the engine’s model and serial number. Record the gearbox or saildrive plate separately before ordering parts.' },
   { url: '/services/', title: 'Understand a repair',
     description: 'See what’s involved in common jobs, from impellers and exhaust elbows to gearboxes and repowers.' },
   { url: '/costs/', title: 'Compare a repair quote',
-    description: 'Check how labour, parts, access and haul-out affect the scope and cost of the work.' },
+    description: 'Compare the same scope across quotes. Look for labour, parts, haul-out and testing after installation.' },
   { url: '/find-a-marine-mechanic/', title: 'Find local help',
     description: 'Choose the right marine trade and prepare the details a mechanic needs before you call.' },
 ];
@@ -116,8 +116,8 @@ const jsonld = {
         <div class="hero-main">
           <h1>Marine Diesel <em>Resource</em></h1>
           <p class="hero-lede">
-            Independent Australian guides to marine diesel engines. Identify your engine,
-            plan maintenance, diagnose a fault or prepare for a repair.
+            Practical guides for Australian boat owners. Learn what a symptom can tell you,
+            what to record and how to prepare for a conversation with a marine mechanic.
           </p>
           <div class="hero-actions">
             <a class="hero-action" href="#resource-library">Browse resources</a>
@@ -184,7 +184,7 @@ const jsonld = {
             <p class="kicker">From the engine bay</p>
             <h2 id="field-notes-h">Marine diesel cooling and condition checks</h2>
           </div>
-          <p>Cooling and condition checks prevent a small warning sign becoming a tow, a rebuild or a flooded cylinder.</p>
+          <p>On an engine with a wet exhaust, a change in the usual discharge can be an early sign of reduced raw-water flow. The cooling guide traces the water path and explains when to shut down.</p>
         </div>
         <div class="feature-grid">
           <a class="feature-card" href="/marine-engine-problems/no-water-from-exhaust/">
@@ -202,15 +202,15 @@ const jsonld = {
         <div class="system-map-copy">
           <p class="kicker">Engine system map</p>
           <h2 id="system-map-h">Marine diesel fault diagnosis by system</h2>
-          <p>A marine diesel is a chain of connected systems. Start where the symptom appears, then move one system at a time.</p>
+          <p>Start with what changed. If the starter turns the engine but it never fires, that is a different fault from a starter that does not turn at all. Use the symptom guides to narrow the possibilities and record what you observed before replacing parts.</p>
         </div>
-        <ol>
-          <li><a href="/marine-engine-problems/marine-fuel-starvation/"><span>01</span><strong>Fuel</strong><small>Tank → filters → pump</small></a></li>
-          <li><a href="/marine-engine-problems/marine-engine-black-smoke/"><span>02</span><strong>Air & combustion</strong><small>Intake → cylinders → load</small></a></li>
-          <li><a href="/guides/how-marine-diesel-cooling-works/"><span>03</span><strong>Cooling</strong><small>Seacock → pump → exchanger</small></a></li>
-          <li><a href="/marine-engine-problems/blocked-exhaust-elbow/"><span>04</span><strong>Wet exhaust</strong><small>Elbow → waterlock → outlet</small></a></li>
-          <li><a href="/services/marine-gearbox-service/"><span>05</span><strong>Drive</strong><small>Gearbox → shaft → propeller</small></a></li>
-        </ol>
+        <ul role="list">
+          <li><a href="/marine-engine-problems/marine-fuel-starvation/"><strong>Fuel</strong><small>Why a restriction may show up under load</small></a></li>
+          <li><a href="/marine-engine-problems/marine-engine-black-smoke/"><strong>Air & combustion</strong><small>What black smoke can tell you</small></a></li>
+          <li><a href="/guides/how-marine-diesel-cooling-works/"><strong>Cooling</strong><small>How raw water removes heat from coolant</small></a></li>
+          <li><a href="/marine-engine-problems/blocked-exhaust-elbow/"><strong>Wet exhaust</strong><small>Where cooling water joins the exhaust</small></a></li>
+          <li><a href="/services/marine-gearbox-service/"><strong>Drive</strong><small>How power gets from the engine to the propeller</small></a></li>
+        </ul>
       </section>
 
       <section class="workshop-library wrap" aria-labelledby="workshop-library-h">

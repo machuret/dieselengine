@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
   /* Color */
-  --color-action-primary: #ff571b;
+  --color-action-primary: var(--palette-mint-light);
   --color-action-secondary: #b9e5f4;
   --color-border: #d7e3ee;
   --color-canvas: #f5f7fa;
@@ -60,9 +60,9 @@
   --palette-network-hover: #f1f7f8;
   --palette-sponsor-media: #f3f6f7;
   --palette-provider-media: #f4f7f5;
-  --palette-action-hover: #ff8554;
+  --palette-action-hover: #a8eee1;
   --palette-ivory: #fffaf0;
-  --palette-on-action: #231407;
+  --palette-on-action: #103b42;
   --palette-panel-border: #d9e6f0;
   --palette-panel-heading: #17334c;
   --palette-panel-hover: #e9f3fa;
