@@ -1,6 +1,7 @@
 ---
 import { brandNameFor } from '../lib/brand-marks.js';
 import { brandDocumentation, brandPowerCharts } from '../data/brand-documentation.js';
+import { brandDiagrams } from '../data/brand-diagrams.js';
 
 const { page } = Astro.props;
 const name = brandNameFor(page.url);
@@ -12,10 +13,11 @@ const slug = page.url.match(/^\/engine-brands\/([^/]+)\/$/)?.[1];
     <span aria-hidden="true"> / </span>{name}
   </p>
 )}
-{slug && (brandDocumentation[slug] || brandPowerCharts[slug]) && (
+{slug && (brandDocumentation[slug] || brandPowerCharts[slug] || brandDiagrams[slug]) && (
   <ul class="source-chips">
     {brandDocumentation[slug] && <li><a href="#brand-manuals">Manuals and documentation</a></li>}
     {brandPowerCharts[slug] && <li><a href="#brand-output">Model output chart</a></li>}
+    {brandDiagrams[slug] && <li><a href="#brand-diagram">Model or manual diagram</a></li>}
   </ul>
 )}
 

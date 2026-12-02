@@ -1,9 +1,11 @@
 ---
 import { brandDocumentation, brandPowerCharts } from '../data/brand-documentation.js';
+import { brandDiagrams } from '../data/brand-diagrams.js';
 
 const { slug } = Astro.props;
 const documentation = brandDocumentation[slug];
 const chart = brandPowerCharts[slug];
+const diagram = brandDiagrams[slug];
 const max = chart ? Math.ceil(Math.max(...chart.models.map(({ power }) => power)) / chart.step) * chart.step : 0;
 const ticks = chart ? Array.from({ length: max / chart.step + 1 }, (_, index) => index * chart.step) : [];
 const axisStart = 156;
@@ -21,6 +23,33 @@ const x = (power) => axisStart + power / max * axisWidth;
     <ul class="source-chips">
       {documentation.links.map(([label, url]) => <li><a href={url} rel="external noopener">{label}</a></li>)}
     </ul>
+  </section>
+)}
+
+{diagram && (
+  <section aria-labelledby="brand-diagram">
+    <h2 id="brand-diagram">{diagram.title}</h2>
+    <figure class="editorial-visual editorial-visual--diagram">
+      <div class="brand-diagram">
+        <div class="brand-diagram__node brand-diagram__root">
+          <strong>{diagram.root[0]}</strong>
+          <span>{diagram.root[1]}</span>
+        </div>
+        <ul class="brand-diagram__branches" role="list">
+          {diagram.branches.map(([label, detail]) => (
+            <li class="brand-diagram__branch">
+              <div class="brand-diagram__node">
+                <strong>{label}</strong>
+                <span>{detail}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <figcaption>
+        {diagram.description} <a href={diagram.source[1]} rel="external noopener">{diagram.source[0]}</a>
+      </figcaption>
+    </figure>
   </section>
 )}
 
@@ -52,6 +81,52 @@ const x = (power) => axisStart + power / max * axisWidth;
 )}
 
 <style>
+  .brand-diagram {
+    padding: var(--space-1rem);
+    background: var(--color-inset);
+  }
+  .brand-diagram__node {
+    display: grid;
+    gap: var(--space-4px);
+    padding: var(--space-0-75rem);
+    border: var(--border-1px) solid var(--color-control-border);
+    border-radius: var(--radius-small);
+    font-size: var(--type-size-0-875rem);
+    line-height: var(--type-leading-1-55);
+  }
+  .brand-diagram__node strong { color: var(--color-heading); }
+  .brand-diagram__root {
+    border-color: var(--color-link);
+    border-inline-start-width: var(--border-3px);
+  }
+  .brand-diagram .brand-diagram__branches {
+    margin: 0 0 0 var(--space-0-75rem);
+    padding: 0;
+    list-style: none;
+  }
+  .brand-diagram .brand-diagram__branch {
+    position: relative;
+    margin: 0;
+    padding: var(--space-0-75rem) 0 0 var(--space-1rem);
+    border-inline-start: var(--border-1px) solid var(--color-link);
+  }
+  .brand-diagram__branch::before {
+    position: absolute;
+    inset: 1.75rem auto auto 0;
+    width: 1rem;
+    border-top: var(--border-1px) solid var(--color-link);
+    content: '';
+  }
+  .brand-diagram__branch:last-child {
+    border-inline-start-color: transparent;
+  }
+  .brand-diagram__branch:last-child::after {
+    position: absolute;
+    inset: 0 auto auto -1px;
+    height: 1.75rem;
+    border-inline-start: var(--border-1px) solid var(--color-link);
+    content: '';
+  }
   .brand-power-chart {
     display: block;
     width: 100%;

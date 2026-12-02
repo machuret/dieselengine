@@ -180,6 +180,63 @@ export const brandDocumentation = {
 };
 
 export const brandPowerCharts = {
+  'caterpillar-marine': {
+    title: 'Cat C9.3 ACERT propulsion ratings',
+    description: 'Match the published duty letter to the fitted engine. The B, C and D versions have different rated speeds and brake power.',
+    source: ['Cat C9.3 marine propulsion performance sheet (PDF)', 'https://emc.cat.com/n/api/pubdirect?media_string_id=LEHM0192-00_1.pdf#page=2'],
+    step: 100,
+    models: [
+      { model: 'B rating', power: 280, rpm: 1800 },
+      { model: 'C rating', power: 310, rpm: 2100 },
+      { model: 'D rating', power: 355, rpm: 2300 },
+    ],
+  },
+  'iveco-fpt-marine': {
+    title: 'FPT N67 280 commercial ratings',
+    description: 'These are three duty ratings for the N67 280. Use the full model name and duty letter when comparing published output.',
+    source: ['FPT Marine Commercial catalogue, N67 280 (PDF)', 'https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/MARINE/COMMERCIAL/Marine_Commercial_EN_2026.pdf?rev=f4d197a5bd1e4861b68b6ac8ac47f734#page=17'],
+    step: 50,
+    models: [
+      { model: 'B rating', power: 191, rpm: 2800 },
+      { model: 'C rating', power: 169, rpm: 2800 },
+      { model: 'D rating', power: 132, rpm: 2500 },
+    ],
+  },
+  'john-deere-marine': {
+    title: 'John Deere 6068SFM85 propulsion duty ratings',
+    description: 'Check the M rating when comparing installations. John Deere describes M1 as suitable for uninterrupted full-power operation, while M5 describes a typical half-hour at full power in each eight-hour period.',
+    source: ['John Deere 6068SFM85 specification and duty table (PDF)', 'https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6068sfm85_a.pdf'],
+    step: 100,
+    models: [
+      { model: 'M1', power: 186, rpm: 2400 },
+      { model: 'M2', power: 209, rpm: 2500 },
+      { model: 'M3', power: 239, rpm: 2600 },
+      { model: 'M4', power: 265, rpm: 2700 },
+      { model: 'M5', power: 298, rpm: 2800 },
+    ],
+  },
+  'man-marine': {
+    title: 'MAN V12 outputs in the ZF POD 4600 package',
+    description: 'These MAN V12 options share the same rated speed. Use the exact engine and drive model on the vessel before comparing a package or requesting parts.',
+    source: ['MAN marine drive system and engine combinations', 'https://www.man.eu/engines/en/products/marine/drive-systems/overview/overview.html'],
+    step: 400,
+    models: [
+      { model: 'V12-1400', power: 1029, rpm: 2300 },
+      { model: 'V12-1550', power: 1140, rpm: 2300 },
+      { model: 'V12-1650', power: 1213, rpm: 2300 },
+    ],
+  },
+  'mtu-detroit': {
+    title: 'mtu Series 2000 M96L yacht propulsion ratings',
+    description: 'These 10-, 12- and 16-cylinder M96L engines share a rated speed and the 1DS duty designation for fast vessels with low load factors. The numbers apply to the mtu M96L family.',
+    source: ['Rolls-Royce mtu Series 2000 M96L and M96X specification sheet (PDF)', 'https://www.mtu-solutions.com/content/dam/mtu/products/yacht/main-propulsion/mtu-series-2000/3238251_MTU_Marine_spec_10V12V16V2000M96LX_1DS.pdf/_jcr_content/renditions/original./3238251_MTU_Marine_spec_10V12V16V2000M96LX_1DS.pdf'],
+    step: 500,
+    models: [
+      { model: '10V M96L', power: 1193, rpm: 2450 },
+      { model: '12V M96L', power: 1432, rpm: 2450 },
+      { model: '16V M96L', power: 1939, rpm: 2450 },
+    ],
+  },
   bukh: {
     title: 'BUKH DV RME commercial propulsion ratings',
     description: 'These are the published figures for two RME variants. Read the full suffix before comparing a yacht’s DV engine with an RME lifeboat package.',
