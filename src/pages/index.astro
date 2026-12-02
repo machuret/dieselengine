@@ -53,8 +53,8 @@ const resources = [
     description: 'Look up an alarm, starting problem, loss of power, smoke or a cooling fault.' },
   { url: '/guides/marine-diesel-maintenance-checklist/', title: 'Plan maintenance',
     description: 'Build a service routine around engine hours, elapsed time and your model’s manual.' },
-  { url: '/engine-brands/', title: 'Identify your engine',
-    description: 'Find the engine’s model and serial number. Record the gearbox or saildrive plate separately before ordering parts.' },
+  { url: '/how/how-to-identify-your-marine-engine/', title: 'Identify your engine',
+    description: 'Find the engine model and serial number, then check the separate gearbox or saildrive plate.' },
   { url: '/services/', title: 'Understand a repair',
     description: 'See what’s involved in common jobs, from impellers and exhaust elbows to gearboxes and repowers.' },
   { url: '/costs/', title: 'Compare a repair quote',
@@ -121,7 +121,7 @@ const jsonld = {
           </p>
           <div class="hero-actions">
             <a class="hero-action" href="#triage-h">Find my engine symptom</a>
-            <a class="hero-action hero-action--secondary" href="#resource-library">Browse resources</a>
+            <a class="hero-action hero-action--secondary" href="/resources/#manuals-and-technical-information">Find my engine manual</a>
           </div>
         </div>
         {site.heroFigure && <picture class="hero-photo">
@@ -145,8 +145,6 @@ const jsonld = {
           <p class="all"><a href="/guides/emergency-engine-shutdown/">Emergency shutdown guidance <span aria-hidden="true">&rarr;</span></a></p>
         </section>
       </section>
-
-      <NetworkSupporters />
 
       <aside class="hero-guides wrap" aria-label="Featured guides">
         <a href="/marine-diesel-engines/">
@@ -180,6 +178,8 @@ const jsonld = {
         <p><a href="/marine-diesel-engines/">Learn how marine diesels work <span aria-hidden="true">→</span></a></p>
       </section>
 
+      <NetworkSupporters />
+
       <section class="field-notes wrap" aria-labelledby="field-notes-h">
         <div class="field-notes-head">
           <div>
@@ -191,7 +191,7 @@ const jsonld = {
         <div class="feature-grid">
           <a class="feature-card" href="/marine-engine-problems/no-water-from-exhaust/">
             <img src="/images/raw-water-strainer-inspection.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Gloved hands inspecting a marine engine raw-water strainer" />
-            <span class="feature-copy"><span class="kicker">Cooling system</span><strong>No water from the exhaust?</strong><span>What to shut down, inspect and clear — in the right order.</span></span>
+            <span class="feature-copy"><span class="kicker">Cooling system</span><strong>No water from the exhaust?</strong><span>When to shut down and what to record once the boat is secure.</span></span>
           </a>
           <a class="feature-card" href="/find-a-marine-mechanic/">
             <img src="/images/marine-mechanic-engine-inspection.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Marine mechanic inspecting an inboard diesel engine aboard a yacht" />

@@ -12,7 +12,7 @@ author: TBD
 reviewed_by: TBD
 prices_checked: PENDING
 schema: [TechArticle, FAQPage, BreadcrumbList]
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # No water coming out of the exhaust
@@ -22,6 +22,21 @@ indicate interrupted raw-water flow. For example, the [Yanmar YM series operatio
 manual](https://www.yanmar.com/marine/wp-content/uploads/2020/03/0AYMM-M0002E_2025.02.pdf#page=49)
 calls for an immediate stop when discharge is low. Use the operator’s manual
 for your exact engine and the emergency plan for your vessel.
+
+## Where the cooling water goes
+
+On a typical heat-exchanger engine with a wet exhaust, seawater enters through
+the hull and flows through the strainer and seawater pump to the heat exchanger.
+It then joins the exhaust gases at the mixing elbow and leaves at the exhaust
+outlet. Engine coolant circulates on the other side of the exchanger, transferring
+heat to the seawater without mixing with it.
+
+<figure class="editorial-visual editorial-visual--diagram">
+  <img src="/images/wet-exhaust-cooling-circuits.svg" width="480" height="350" loading="lazy" decoding="async" alt="Seawater travels from the hull intake and seacock through the strainer, seawater pump, heat exchanger and mixing elbow to the exhaust outlet. A separate closed loop circulates coolant between the engine and heat exchanger.">
+  <figcaption>Typical flow in a heat-exchanger installation with a wet exhaust. The two circuits share a heat exchanger and remain separate. Layout and extra components vary by boat.</figcaption>
+</figure>
+
+[Yanmar YM series operator manual, cooling components and system description (PDF)](https://www.yanmar.com/marine/wp-content/uploads/2020/03/0AYMM-M0002E_2025.02.pdf#page=19)
 
 ## Possible causes of lost raw-water flow
 

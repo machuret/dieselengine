@@ -14,7 +14,11 @@ const definitions = [
   [/alarm|shutdown|emergency/i, 'Emergency response sequence', ['Reduce load', 'Read alarm', 'Shut down safely', 'Control hazard', 'Record evidence']],
   [/troubleshoot|problem|symptom/i, 'Fault-isolation sequence', ['Describe symptom', 'Check stop conditions', 'Verify basics', 'Test one system', 'Record result']],
 ];
-const selected = definitions.find(([pattern]) => pattern.test(`${page.url} ${page.title}`));
+const hasDedicatedDiagram = [
+  '/guides/emergency-engine-shutdown/',
+  '/marine-engine-problems/no-water-from-exhaust/',
+].includes(page.url);
+const selected = hasDedicatedDiagram ? undefined : definitions.find(([pattern]) => pattern.test(`${page.url} ${page.title}`));
 ---
 {selected && (
   <figure class="technical-diagram">

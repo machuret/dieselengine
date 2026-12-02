@@ -11,7 +11,7 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-12-03
 ---
 
 # Yanmar marine engines in Australia
@@ -20,6 +20,23 @@ Start with the full model and serial number on the engine plate. Yanmar has
 published marine engines for sailboats and larger inboard installations. Use the
 [Yanmar marine engine finder](https://www.yanmar.com/marine/products/engines/search-engines/)
 to check the exact model and locate the appropriate documentation.
+
+- [Find the right Yanmar manual](#find-the-right-yanmar-manual)
+- [Find Australian support](/distributors/yanmar/)
+
+## Find the right Yanmar manual
+
+| What the plate says | Official documentation |
+| --- | --- |
+| 2YM15, 3YM20 or 3YM30AE | [YM series operation manual (PDF)](https://www.yanmar.com/marine/wp-content/uploads/2020/03/0AYMM-M0002E_2025.02.pdf) |
+| 3JH40, 4JH45, 4JH57, 4JH80 or 4JH110 | [JH common-rail operation manual (PDF)](https://www.yanmar.com/marine/wp-content/uploads/2025/10/0AJHC-EN001F-Sep.2025-0_JH-CR_OPM_20250917.pdf) |
+| Older or discontinued model | Follow [Yanmar’s manual lookup guidance](https://www.yanmar.com/marine/service/faq/) and give the dealer the complete engine model and serial number. |
+
+If you are looking at a **3YM30AE** repower, the official model page has
+separate drawings for a bare engine, a KM2P-1 shaft gearbox and an SD25
+saildrive. Compare the drawing for the package on the quote. Yanmar’s published
+length includes the KM2P-1 gear and its height includes the U-type exhaust
+elbow. [3YM30AE specifications and drawings](https://www.yanmar.com/marine/product/engines/3ym30ae/)
 
 ## Where you find them
 
@@ -51,11 +68,12 @@ ran. Service records tell you when time-based jobs were last done. See
 drive combination, and whether it can access any model-specific diagnostic tools
 needed for the job.
 
-## What comes up in workshops
+## What to check on a used Yanmar
 
-Impellers and raw water circuits; leg anodes consumed quickly in warm water;
-mixing elbows; bore glazing from prolonged light loading; and fuel problems from
-tanks that sit between uses.
+Ask for records that name both the engine and the drive. On a 3YM30AE with an
+SD25, look for the drive’s own service history and the date of the last diaphragm
+work. On a shaft installation, ask which gearbox and ratio are fitted. A receipt
+that only says “Yanmar service” leaves those questions open.
 
 ## Frequently asked questions
 
