@@ -14,6 +14,7 @@ import GuideActionSummary from '../components/GuideActionSummary.astro';
 import ReviewStatus from '../components/ReviewStatus.astro';
 import TechnicalDiagram from '../components/TechnicalDiagram.astro';
 import BrandModelEvidence from '../components/BrandModelEvidence.astro';
+import BrandDocumentation from '../components/BrandDocumentation.astro';
 import ContextualProviders from '../components/ContextualProviders.astro';
 import BrandIdentity from '../components/BrandIdentity.astro';
 import BrandDirectory from '../components/BrandDirectory.astro';
@@ -238,6 +239,7 @@ const jsonld = {
             </details>
           )}
           <slot />
+          {page.pageType === 'brand-hub' && <BrandDocumentation slug={page.url.match(/^\/engine-brands\/([^/]+)\/$/)?.[1]} />}
           <GuideActionSummary page={page} />
           <EngineProfile page={page} />
           {page.pageType === 'brand-hub' && <BrandModelEvidence page={page} />}

@@ -11,56 +11,57 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-12-03
 ---
 
-# Scania Marine marine engines in Australia
+# Scania marine engines in Australia
 
-Scania's Australian marine business sits inside the organisation that
-supports its road transport customers, and for a boat owner that arrangement is
-unusual and mostly favourable.
+Start with the **full type code, engine serial number, rated kW and rpm**.
+Scania Australia lists 9-, 13- and 16-litre families for propulsion and auxiliary
+applications. For a repower, compare propulsion ratings for the vessel’s
+intended duty, then match the gearbox and propeller to the exact engine.
+[Scania Australia marine specifications](https://www.scania.com/au/en/home/products/power-solutions/marine-power-systems/marine-power-systems-specifications.html)
 
-## Where you find them
+## How to read a Scania propulsion rating
 
-**DI13 and DI16** — commercial vessels, ferries, charter and patrol craft, plus
-larger Australian-built motor yachts including parts of the Maritimo range.
+Keep the letters and numbers together. In Scania’s DI13 XPI manual, **DI13
+076M** is an example: 13 identifies the displacement class, 076 identifies a
+performance and certification variant, and M identifies the marine application.
+Use the exact variant’s data sheet and rating; the DI13 family name alone is
+too broad to select parts or compare output. [Scania DI13 XPI identification, PDF page 17](https://www.scania.com/content/dam/www/market/us/pleasure-craft/DI13-XPI-OM-Scania-Marine-Engine.pdf#page=17)
 
-## What owners should know
+Scania distinguishes continuous propulsion service (ICFN) from intermittent
+service (IFN). Give the supplier the vessel’s operating profile and confirm the
+definition on the exact rating sheet. Auxiliary engine ratings have their own
+definitions. [Scania marine range and duty ratings (PDF)](https://www.scania.com/content/dam/www/market/master/pdf/engines/marine-engines-product-range-brochure.pdf#page=5)
 
-**Parts logistics are excellent**, because road transport cannot wait for parts
-and the inventory reflects that. Service response in the main centres is
-oriented to minimising downtime.
+## Example: full-load output and propeller demand
 
-**Engine knowledge is deep**, because the base engines are close relatives of
-what the branch works on daily.
+This historical DI13 092M data sheet shows how two figures for the same rpm can
+serve different purposes. At **1,500 rpm**, it lists **244 kW** at full load and
+**163 kW** on its reference propeller curve. Use the actual vessel’s installation
+and load data when assessing a repower.
 
-**Marine specialisation is narrower.** The number of people in the organisation
-who understand a wet exhaust, a raw water circuit and a marine gearbox is much
-smaller than the number who understand the engine. Ask for a marine-experienced
-technician rather than assuming — see
-[Scania distributors](/distributors/scania-marine/).
+<figure class="editorial-visual editorial-visual--diagram">
+  <img src="/images/scania-di13-reference-curves.svg" width="480" height="308" loading="lazy" decoding="async" alt="Scania DI13 092M example. At 1,200, 1,500 and 1,800 rpm, published full-load power is 202, 244 and 257 kilowatts. The reference propeller curve shows 93, 163 and 257 kilowatts.">
+  <figcaption>Three published data points for one ICFN configuration. The propeller curve is a reference from the data sheet. Actual demand depends on the vessel and propeller.</figcaption>
+</figure>
 
-**Marine componentry comes through the marine channel** — heat exchanger,
-marine-configuration aftercooler, sea water pump, exhaust arrangement, gearbox
-interface.
+[Scania DI13 092M ICFN data sheet (PDF)](https://www.scania.com/content/dam/www/market/master/products/power-solutions/engine-pdfs/marine/marine-propulsion/DI13-092M_257kW_SCR.pdf)
 
-## Give the branch the marine context
+## What to send when arranging service
 
-When booking, provide the engine serial number, duty rating, vessel use and
-whether the fault involves the base engine or its marine systems. A road-engine
-technician may understand the fuel and control platform perfectly while still
-needing a marine colleague for the raw-water, wet-exhaust or gearbox side. For
-a twin installation, record comparable rpm, temperature and load data from
-both engines before the visit.
+- Photograph the engine plate and the gearbox plate.
+- Give the supplier the engine’s duty rating, the work the boat does and whether the issue involves the marine cooling system, the exhaust or the drive.
+- For twins, bring comparable alarm, rpm and load records from both engines if already available.
+- Ask who can handle the exact configuration and whether the work can be done at the berth. See the [Australian distributor guide](/distributors/scania-marine/) for booking questions.
 
 ## Frequently asked questions
 
-**Are parts easy to get?** Parts logistics are strong because the network exists to keep commercial transport running. Marine-specific componentry is the part to confirm.
+**Which Scania manual should I open?**
+Match the full type code and serial number. The DI13 XPI manual is a starting
+point for that family. Confirm the revision and equipment shown in your manual.
 
-**Can any Scania branch service a marine engine?** Base engine work generally. Wet exhaust, raw water and marine gearbox knowledge is narrower — ask for a marine-experienced technician.
-
-**Where are they used in Australia?** Commercial vessels and larger Australian-built recreational craft.
-
-**Does the road-transport connection help?** On parts availability and response time, yes. On marine installation knowledge, it is the thing to check.
-
-**What is the duty rating on my engine?** The plate carries it, and it matters for commercial operation and warranty.
+**Can I use the headline horsepower to compare two DI13 engines?**
+Compare the rating, rated speed and application as well. The same headline
+figure can describe a different load profile or operating speed.

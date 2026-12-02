@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290" role="img" aria-labelledby="title">
+  <title id="title">What to copy from Volvo Penta identification plates</title>
+  <rect width="480" height="290" rx="16" fill="#eef5fa"/>
+  <g font-family="system-ui, sans-serif" fill="#112b46">
+    <text x="20" y="34" font-size="21" font-weight="700">What to copy from each plate</text>
+    <g fill="#fff" stroke="#a4bdd0" stroke-width="2">
+      <rect x="20" y="57" width="440" height="52" rx="8"/>
+      <rect x="20" y="122" width="440" height="69" rx="8"/>
+      <rect x="20" y="204" width="440" height="65" rx="8"/>
+    </g>
+    <g font-size="18" font-weight="700">
+      <text x="35" y="89">Engine</text>
+      <text x="35" y="150">Drive or gear</text>
+      <text x="35" y="230">Transom shield</text>
+    </g>
+    <g font-size="16">
+      <text x="188" y="89">Designation · product no. · serial</text>
+      <text x="188" y="150">Designation · product no. · serial<tspan x="188" dy="23">Gear ratio, if shown</tspan></text>
+      <text x="188" y="230">Designation · product no. · serial</text>
+      <text x="35" y="252">Where fitted and relevant to the job</text>
+    </g>
+  </g>
+</svg>

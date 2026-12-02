@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="308" viewBox="0 0 480 308" role="img" aria-labelledby="title">
+  <title id="title">Published Scania DI13 092M gross power and reference propeller load</title>
+  <rect width="480" height="308" rx="16" fill="#eef5fa"/>
+  <g font-family="system-ui, sans-serif" fill="#112b46">
+    <text x="20" y="34" font-size="21" font-weight="700">DI13 092M · power by engine speed</text>
+    <path d="M64 88H432 M64 135H432 M64 182H432 M64 229H432" fill="none" stroke="#a4bdd0"/>
+    <g text-anchor="end" font-size="15">
+      <text x="54" y="65">kW</text><text x="54" y="93">250</text><text x="54" y="140">200</text>
+      <text x="54" y="187">150</text><text x="54" y="234">100</text>
+    </g>
+    <path d="M64 133.1L248 93.6L432 81.4" fill="none" stroke="#135d82" stroke-width="4"/>
+    <path d="M64 235.6L248 169.8L432 81.4" fill="none" stroke="#925222" stroke-width="4" stroke-dasharray="8 5"/>
+    <g fill="#135d82">
+      <circle cx="64" cy="133.1" r="4"/><circle cx="248" cy="93.6" r="4"/><circle cx="432" cy="81.4" r="4"/>
+    </g>
+    <g fill="#925222">
+      <circle cx="64" cy="235.6" r="4"/><circle cx="248" cy="169.8" r="4"/>
+    </g>
+    <g text-anchor="middle" font-size="16">
+      <text x="64" y="260">1,200</text><text x="248" y="260">1,500</text><text x="425" y="260">1,800 rpm</text>
+    </g>
+    <path d="M37 282h27" stroke="#135d82" stroke-width="4"/>
+    <path d="M224 282h27" stroke="#925222" stroke-width="4" stroke-dasharray="8 5"/>
+    <g font-size="16"><text x="74" y="288">Full load</text><text x="261" y="288">Reference propeller curve</text></g>
+  </g>
+</svg>

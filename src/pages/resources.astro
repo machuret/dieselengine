@@ -1,6 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import site from '../../site.config.json' with { type: 'json' };
+import { brandDocumentation } from '../data/brand-documentation.js';
 
 const page = {
   url: '/resources/', title: 'Authoritative Marine Diesel Resources',
@@ -67,11 +68,12 @@ const page = {
       <span>Match the model on your plate to the official manual and find support for older engines.</span>
       <em>Yanmar owner guide →</em>
     </a>
-    <a href="https://www.cummins.com/parts/manuals-and-technical-documents" rel="external noopener">
-      <strong>Cummins manuals and technical documents</strong>
-      <span>Owner manuals, wiring diagrams and serial-number-specific QuickServe information.</span>
-      <em>cummins.com ↗</em>
-    </a>
+    {Object.entries(brandDocumentation).map(([slug, entry]) => (
+      <a href={`/engine-brands/${slug}/#brand-manuals`}>
+        <strong>{entry.name} manuals and documentation</strong>
+        <span>{entry.note}</span>
+      </a>
+    ))}
   </div>
 
   <h2>Quotes, repairs and privacy</h2>

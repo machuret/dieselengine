@@ -36,6 +36,11 @@ Plate locations vary by model and year. The manufacturer’s guide shows
 examples of engine, drive and transom-shield labels and which number to copy.
 [Volvo Penta identification diagrams](https://www.volvopenta.com/en-us/support/find-your-serial-number/)
 
+<figure class="editorial-visual editorial-visual--diagram">
+  <img src="/images/volvo-penta-identification-record.svg" width="480" height="290" loading="lazy" decoding="async" alt="Record the designation, product number and serial number for the engine. Record those numbers and the gear ratio separately for the drive or reverse gear. Identify the transom shield separately if it is part of the job.">
+  <figcaption>Use the plate for the part of the installation you are servicing. Plate layouts and locations vary. See Volvo Penta’s identification diagrams above for examples.</figcaption>
+</figure>
+
 ## Where you find them
 
 The **D1 and D2** families include small sailing auxiliaries. Larger Volvo
