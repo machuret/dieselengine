@@ -4,16 +4,16 @@ import { useEffect, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import { Pause, Play } from 'lucide-react';
 import { InfiniteSlider } from '@/components/ui/infinite-slider';
-import { loadSupporters, type Supporter } from '@/lib/network-supporters';
+import { loadSupporters, supportersPage, type Supporter } from '@/lib/network-supporters';
 
 function SponsorLink({ supporter, repeat = false }: { supporter: Supporter; repeat?: boolean }) {
   return (
     <a
       className="sponsor-logo flex"
       href={supporter.href}
-      target={supporter.external ? '_blank' : undefined}
-      rel={supporter.external ? 'sponsored nofollow noopener noreferrer' : undefined}
-      aria-label={supporter.external ? supporter.name + ' (opens in a new tab)' : 'Read our ' + supporter.name + ' feature'}
+      target={supporter.sponsorWebsite ? '_blank' : undefined}
+      rel={supporter.sponsorWebsite ? 'sponsored nofollow noopener noreferrer' : undefined}
+      aria-label={supporter.sponsorWebsite ? supporter.name + ' (opens in a new tab)' : 'Read our ' + supporter.name + ' feature'}
       tabIndex={repeat ? -1 : undefined}
     >
       <img src={supporter.logo} alt="" width={240} height={120} loading="lazy" decoding="async" />
@@ -50,7 +50,7 @@ export function SponsorMarquee() {
       <div className="sponsor-marquee-header flex">
         <h2 id="sponsor-heading">Our supporters</h2>
         <div className="sponsor-marquee-actions flex">
-          <a href="/supporters/">Meet our supporters <span aria-hidden="true">→</span></a>
+          <a href={supportersPage}>Meet our supporters <span aria-hidden="true">→</span></a>
           {!reducedMotion && supporters.length > 1 && (
             <button type="button" onClick={() => setPaused((value) => !value)}>
               {paused ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}

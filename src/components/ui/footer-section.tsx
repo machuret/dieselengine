@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { animate, stagger, useInView, useReducedMotion } from 'motion/react';
+import { supportersPage } from '@/lib/network-supporters';
 
 const footerLinks = [
   {
@@ -40,7 +41,7 @@ const footerLinks = [
       ['Search the site', '/search/'],
       ['Find a mechanic', '/find-a-marine-mechanic/'],
       ['About us', '/about/'],
-      ['Supporters', '/supporters/'],
+      ['Supporters', supportersPage],
       ['Our Network', '/network/'],
       ['Gabriel Machuret', '/about/gabriel-machuret/'],
       ['Contact', '/contact/'],

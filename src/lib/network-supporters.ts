@@ -32,9 +32,10 @@ export type Supporter = {
   name: string;
   href: string;
   logo: string;
-  external: boolean;
+  sponsorWebsite: boolean;
 };
 
+export const supportersPage = 'https://yousail.com.au/supporters';
 const feedOrigin = 'https://yousail.com.au/api/network-sponsors';
 const site = 'marinedieselengine';
 
@@ -81,9 +82,9 @@ export async function loadSupporters(signal: AbortSignal): Promise<Supporter[]> 
     supporters.push({
       id: entry.id,
       name: feature === 'survival-kit' ? 'SURVIVAL' : entry.name.trim(),
-      href: feature ? '/supporters/' + feature + '/' : target.href,
+      href: feature ? supportersPage + '/' + feature : target.href,
       logo,
-      external: !feature,
+      sponsorWebsite: !feature,
     });
   }
 
