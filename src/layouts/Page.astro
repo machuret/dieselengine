@@ -13,6 +13,7 @@ import JourneyLinks from '../components/JourneyLinks.astro';
 import GuideActionSummary from '../components/GuideActionSummary.astro';
 import ReviewStatus from '../components/ReviewStatus.astro';
 import TechnicalDiagram from '../components/TechnicalDiagram.astro';
+import { manualDiagrams } from '../data/manual-diagrams.js';
 import BrandModelEvidence from '../components/BrandModelEvidence.astro';
 import BrandDocumentation from '../components/BrandDocumentation.astro';
 import ContextualProviders from '../components/ContextualProviders.astro';
@@ -44,8 +45,10 @@ const schemaType = page.schema.includes('TechArticle')
       : page.schema.includes('WebPage')
         ? 'WebPage'
         : 'Article';
-const headings = page.headings ?? [];
-const showToc = headings.length >= 4;
+const manualDiagram = manualDiagrams[page.url];
+const headings = [...(page.headings ?? [])];
+if (manualDiagram) headings.push({ slug: 'manual-diagram', text: manualDiagram.title });
+const showToc = headings.length >= 4 || Boolean(manualDiagram);
 const title = seoTitle(
   { title: page.seoTitleTag ?? page.seoTitle ?? page.title },
   site.publisherName,
@@ -246,7 +249,7 @@ const jsonld = {
           <EngineComparisons page={page} />
           <EditorialReferences page={page} />
           <EditorialVisual page={page} />
-          <TechnicalDiagram page={page} />
+          <TechnicalDiagram page={page} manualDiagram={manualDiagram} />
           {page.geo && <GeoBrief page={page} />}
           {page.pageType === 'city-hub' && <StateRules state={page.geo?.state} />}
           {page.pageType === 'city-hub' && <ServiceIndex city={page.geo?.city} />}

@@ -12,16 +12,15 @@ author: TBD
 reviewed_by: TBD
 relates_to: [/marine-engine-problems/marine-engine-overheating/, /services/heat-exchanger-service/, /guides/heat-exchanger-service-cost/]
 schema: [TechArticle, HowTo, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-12-03
 ---
 
 # How to tell if your heat exchanger is blocked
 
-**The classic sign is an engine that runs at normal temperature at idle and in
-the marina, then overheats under sustained load — and still has good water flow
-from the exhaust.** Good flow rules out the impeller, which is what most owners
-check first. A blocked heat exchanger moves enough water at low load and not
-enough at high load.
+**An engine that runs at normal temperature at idle but overheats under
+sustained load may have a restricted heat exchanger.** Visible exhaust water
+confirms some seawater flow. A worn impeller, partial blockage or coolant-side
+fault can still produce the same pattern.
 
 The heat exchanger is where the engine's coolant gives its heat to the seawater.
 It silts up gradually from the inside and nothing warns you.
@@ -30,22 +29,21 @@ It silts up gradually from the inside and nothing warns you.
 
 Work through these in order. Each one narrows it.
 
-1. **Is water coming out of the exhaust?** Good flow means the impeller and the
-   intake are probably fine, which moves suspicion downstream to the exchanger.
-   No flow is an impeller, strainer or seacock problem — shut down.
+1. **Is water coming out of the exhaust?** Compare the flow with what you
+   normally see. If flow is absent or the engine is overheating, shut down
+   safely and investigate once it has cooled.
 2. **Does it overheat only under load?** Normal at idle, rising at cruise, alarm
    at full throttle is the signature. A blockage that copes at low flow cannot
    cope at high.
 3. **Has it been getting worse over seasons?** Silting is cumulative. Owners
    often recall the engine running "a bit warm" for a year or two first.
-4. **When was it last cleaned?** If the answer is never, or nobody knows, that is
-   the most likely cause regardless of anything else.
+4. **When was it last cleaned?** Check the service record for the tube stack,
+   hoses and pump. Unknown service history is a reason to inspect the system.
 5. **Where does the boat live?** Shallow, sandy, silty or muddy water loads the
    circuit far faster than clean deep water. A Moreton Bay or Brisbane River boat
    silts faster than a Hobart one.
-6. **What does the pencil anode look like?** The anode inside the exchanger is
-   the most neglected component on a marine engine. If it has never been
-   replaced, the tube bundle has been unprotected for years.
+6. **Does the exchanger have a pencil anode?** If the manufacturer specifies one,
+   check its condition at the prescribed interval.
 
 ## What else produces the same symptom
 
@@ -91,12 +89,13 @@ A restriction that passes enough water at low flow cannot pass enough at high
 flow. A silted heat exchanger is the classic cause.
 
 **I replaced the impeller and it still overheats. What now?**
-The heat exchanger, the exhaust elbow, or a fouled hull. Good exhaust water flow
-with overheating under load points at the exchanger.
+Ask the mechanic to check both cooling circuits, the exhaust elbow and engine
+load. Visible exhaust water alone does not establish that the seawater rate is
+adequate under load.
 
 **How often should a heat exchanger be cleaned?**
-On an interval set by the water you operate in. Silty, sandy or warm water means
-considerably more often than a generic manual figure.
+Start with the interval for the fitted engine. Ask the mechanic whether your
+operating waters and the condition of the tube stack warrant earlier inspection.
 
 **What is the pencil anode?**
 A small sacrificial anode threaded into the heat exchanger that protects the

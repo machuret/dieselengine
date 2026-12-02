@@ -1,5 +1,5 @@
 ---
-const { page } = Astro.props;
+const { page, manualDiagram } = Astro.props;
 const definitions = [
   [/cool|overheat|raw-water|impeller/i, 'Raw-water cooling path', ['Seacock', 'Strainer', 'Pump & impeller', 'Heat exchanger', 'Exhaust outlet']],
   [/fuel|bleed|inject/i, 'Marine diesel fuel path', ['Tank pickup', 'Primary filter', 'Lift pump', 'Secondary filter', 'Injection system']],
@@ -18,11 +18,103 @@ const hasDedicatedDiagram = [
   '/guides/emergency-engine-shutdown/',
   '/marine-engine-problems/no-water-from-exhaust/',
 ].includes(page.url);
-const selected = hasDedicatedDiagram ? undefined : definitions.find(([pattern]) => pattern.test(`${page.url} ${page.title}`));
+const selected = manualDiagram || hasDedicatedDiagram ? undefined : definitions.find(([pattern]) => pattern.test(`${page.url} ${page.title}`));
 ---
+{manualDiagram && (
+  <section aria-labelledby="manual-diagram">
+    <h2 id="manual-diagram">{manualDiagram.title}</h2>
+    <figure class="editorial-visual editorial-visual--diagram manual-diagram">
+      <div class="manual-diagram__body">
+        {manualDiagram.root ? (
+          <div class="manual-diagram__tree">
+            <p class="manual-diagram__root">{manualDiagram.root}</p>
+            <ul class="manual-diagram__nodes" role="list">
+              {manualDiagram.nodes.map(([name, detail]) => (
+                <li><strong>{name}</strong><span>{detail}</span></li>
+              ))}
+            </ul>
+          </div>
+        ) : (
+          <ol class="manual-diagram__nodes manual-diagram__sequence" role="list">
+            {manualDiagram.nodes.map(([name, detail]) => (
+              <li><strong>{name}</strong><span>{detail}</span></li>
+            ))}
+          </ol>
+        )}
+      </div>
+      <figcaption>
+        {manualDiagram.note} <a href={manualDiagram.source[1]} rel="external noopener">{manualDiagram.source[0]}</a>
+      </figcaption>
+    </figure>
+  </section>
+)}
 {selected && (
   <figure class="technical-diagram">
     <figcaption><strong>{selected[1]}</strong><span>Simplified editorial diagram—not a substitute for the exact engine and vessel manuals.</span></figcaption>
     <ol>{selected[2].map((label, index) => <li><span>{index + 1}</span><strong>{label}</strong></li>)}</ol>
   </figure>
 )}
+
+<style>
+  .manual-diagram__body {
+    padding: var(--space-1rem);
+    background: var(--color-inset);
+  }
+  .manual-diagram__tree .manual-diagram__root {
+    margin: 0;
+    padding: var(--space-0-75rem);
+    border: var(--border-1px) solid var(--color-control-border);
+    border-inline-start: var(--border-3px) solid var(--color-link);
+    border-radius: var(--radius-small);
+    background: var(--color-surface);
+    color: var(--color-heading);
+    font-size: var(--type-size-1rem);
+    font-weight: var(--type-weight-700);
+  }
+  .manual-diagram .manual-diagram__nodes {
+    display: grid;
+    gap: var(--space-1rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .manual-diagram__tree .manual-diagram__nodes {
+    padding-block-start: var(--space-1rem);
+    padding-inline-start: var(--space-1-5rem);
+  }
+  .manual-diagram .manual-diagram__nodes li {
+    position: relative;
+    display: grid;
+    gap: var(--space-4px);
+    margin: 0;
+    padding: var(--space-0-75rem);
+    border: var(--border-1px) solid var(--color-control-border);
+    border-radius: var(--radius-small);
+    background: var(--color-surface);
+    font-size: var(--type-size-0-875rem);
+    line-height: var(--type-leading-1-55);
+  }
+  .manual-diagram__nodes strong { color: var(--color-heading); }
+  .manual-diagram__tree li::before {
+    position: absolute;
+    inset: 50% 100% auto auto;
+    width: var(--space-0-75rem);
+    border-top: var(--border-1px) solid var(--color-link);
+    content: '';
+  }
+  .manual-diagram__tree li::after {
+    position: absolute;
+    inset: calc(-1 * var(--space-1rem) - var(--border-1px)) calc(100% + var(--space-0-75rem)) calc(-1 * var(--border-1px)) auto;
+    border-inline-start: var(--border-1px) solid var(--color-link);
+    content: '';
+  }
+  .manual-diagram__tree li:last-child::after { inset-block-end: 50%; }
+  .manual-diagram__sequence li:not(:last-child)::after {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    color: var(--color-link);
+    line-height: var(--type-leading-1);
+    content: '↓' / '';
+  }
+</style>
