@@ -11,38 +11,33 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-12-03
 ---
 
 # Bukh in Australia
 
-Bukh built small marine diesels with a reputation for being almost impossible to
-stop, and they remain in Australian cruising yachts and in lifeboat service
-decades on.
+Start with the complete BUKH model and suffix. BUKH publishes separate
+operator manuals for the **DV24 ME** and the **DV24 RME**. Its library groups
+the ME among seawater and heat-exchanger configurations and the RME under
+keel-cooled SOLAS engines. Record the gearbox and actual cooling arrangement
+before asking for a manual or ordering parts.
+[BUKH operator manual library](https://bukh.dk/betjeningsvejledning/)
 
 ## Where you find them
 
-**DV10, DV20 and DV24** — small cruising yacht auxiliaries, and the lifeboat
-engines that built the brand's reputation for starting in any conditions.
+The DV name appears across several versions. The two RME engines plotted
+below are examples from BUKH’s commercial range. Check the actual
+designation before applying those figures to an older yacht auxiliary.
+[Compare BUKH RME output](#brand-output)
 
 ## What owners should know
 
-**These are mechanical engines**, entirely free of electronics, which means an
-experienced independent can work on one and there is no software access to
-negotiate.
-
-**Parts are the consideration.** The Australian network is thin and some parts
-come from Europe. Establish availability and lead time before committing to a
-job, and carry spares for offshore work.
-
-**They are over-engineered for their output**, which is why so many survive.
-Owners frequently find the surrounding installation — exhaust, loom, panel,
-mounts, raw water circuit — has aged faster than the engine.
-
-**The honest question on an old Bukh** is the same as on an old Perkins: whether
-the whole installation is worth continuing to support, not whether the engine
-will keep going. It probably will. See
-[repower or rebuild](/guides/repower-vs-rebuild/).
+Confirm availability and lead time for the exact parts before arranging
+work. If the engine has been converted or repowered, photograph the
+cooling circuit, exhaust, panel and gearbox so the supplier can distinguish
+original equipment from changes made on the boat. See
+[repower or rebuild](/guides/repower-vs-rebuild/) when the installation also
+needs major work.
 
 ## Assess the whole installation
 
@@ -55,11 +50,15 @@ needed to make the entire propulsion installation dependable.
 
 ## Frequently asked questions
 
-**Are Bukh parts still available in Australia?** The network is thin and some parts come from Europe. Confirm availability and lead time before booking work.
+**What should I send when asking for BUKH parts in Australia?** Send the model,
+suffix, serial number and a photo of the fitted part. Ask for the confirmed
+part number and lead time.
 
-**Can an independent service a Bukh?** Yes. They are entirely mechanical with no software to license.
+**Can an independent service a Bukh?** Ask whether the mechanic has worked on
+your DV variant and the type of cooling system fitted.
 
-**Why do so many survive?** They were built substantially for their output, originally for lifeboat service where starting was non-negotiable.
+**Is the DV24 ME manual the same as the DV24 RME manual?** BUKH lists them
+separately. Match the model on the plate and confirm the cooling configuration.
 
 **What usually needs attention first?** The installation around the engine — exhaust, loom, panel, mounts and raw water circuit — rather than the engine.
 

@@ -11,82 +11,53 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-12-03
 ---
 
 # ZF marine gearboxes in Australia
 
-ZF makes the gearbox behind a large share of Australian marine diesels. This
-page is about the gearbox itself — what the families are, what goes wrong, and
-what an owner should check.
+Start with the **gearbox plate**, even if you know the engine model. Photograph
+the complete ZF designation, serial number and reduction ratio. Check the
+manual for that exact gearbox before buying oil or parts. If you are planning a
+replacement, ask for the drawing of the gearbox you have and the one proposed.
 
-## The families
+## Why the suffix and layout matter
 
-**ZF 25, 45 and 63** — sailboat auxiliaries and small inboards.
+ZF’s selection guide lists the **ZF 45-1** as a parallel-offset gear, the **ZF
+45 C** as coaxial and the **ZF 45 A** as down-angle. Those layouts place the
+output shaft differently. A similar case size or family name cannot tell an
+installer where the output flange will land on your existing shaft line.
+[ZF Marine selection guide (PDF)](https://www.zf.com/products/media/industrial/marine/brochures_1/Product_Selection_Guide.pdf#page=12)
 
-**ZF 220 and 280** — larger recreational and light commercial installations.
+<figure class="editorial-visual editorial-visual--diagram">
+  <img src="/images/zf-45-gearbox-layouts.svg" width="480" height="314" loading="lazy" decoding="async" alt="ZF 45-1 has parallel but offset input and output shafts. ZF 45 C puts their axes in line. ZF 45 A sends the output down at an angle.">
+  <figcaption>Layout comparison based on ZF’s selection guide. The illustration shows relative shaft direction without dimensions. Use the drawing for the actual model when checking alignment.</figcaption>
+</figure>
 
-The range absorbed the **Hurth** designs, so older Hurth-badged boxes are not
-orphans — see [Hurth gearboxes](/engine-brands/hurth/).
+## Check the existing gearbox before asking for a quote
 
-## What the gearbox actually does
+| Record from the boat | Why it matters |
+| --- | --- |
+| Exact designation, serial number and ratio | Helps the supplier match a manual, parts or replacement unit. |
+| Shaft line, output flange and available service access | Lets the installer compare the fitted and proposed packages. |
+| Change in engagement, unusual noise or visible oil condition | Gives the mechanic a starting point for diagnosis. A symptom alone cannot identify the failed part. |
+| Latest engine and gearbox service records | Shows whether gearbox service was included in past work. |
 
-Three jobs: selects ahead, astern and neutral; reduces engine speed to a
-propeller speed that works; and takes the propeller's thrust into the boat
-through a thrust bearing.
-
-That third job is why alignment matters so much. A box run behind a misaligned
-shaft usually fails at the bearing rather than the clutches — see
-[how a marine gearbox works](/guides/how-a-marine-gearbox-works/).
-
-## The four things to check
-
-**Oil type.** Some take automatic transmission fluid, some engine oil of a
-specified grade. The wrong one causes clutch problems that look like mechanical
-failure. The plate on the box is the authority.
-
-**Oil condition.** Milky means water, almost always through a corroded oil
-cooler in the raw water circuit — a part to replace, not flush. Dark and
-burnt-smelling means clutch slip. Metallic glitter means internal wear.
-
-**Engagement behaviour.** Slow engagement, slipping under load, or a delay of
-several seconds points at low oil, a control cable short of full travel, or an
-idle too low to build pressure — before it points at worn clutch packs.
-
-**Alignment**, periodically and after any grounding or new mounts.
-
-See [how to check and change marine gearbox oil](/how/how-to-check-and-change-marine-gearbox-oil/).
-
-## The scheduling mistake
-
-Your engine and gearbox usually come from different manufacturers and are
-serviced by different specialists, which produces a recurring and expensive
-misunderstanding: an owner books an engine service and assumes the gearbox is
-included.
-
-**It usually is not.** Ask explicitly.
-
-For who supplies and services these boxes, see
-[ZF distributors](/distributors/zf-marine/), and for rebuild economics,
-[marine gearbox rebuild cost](/guides/marine-gearbox-rebuild-cost/).
+Ask for the handbook for your exact model and confirm which work is included
+when booking a service. If the plate says Hurth, record that designation before
+looking up an equivalent. See the [Hurth gearbox guide](/engine-brands/hurth/)
+and [ZF support in Australia](/distributors/zf-marine/).
 
 ## Frequently asked questions
 
-**Is my Hurth gearbox still supported?**
-Yes. Hurth designs were absorbed into the ZF range.
-
 **What oil does my ZF take?**
-It depends on the model — some automatic transmission fluid, some engine oil of
-a stated grade. The plate on the box is the authority.
+Use the oil specified for the full model in its handbook. Have a dealer match
+the manual if you cannot identify the gearbox.
 
-**Why is my gearbox oil milky?**
-Water is entering, most often through a corroded oil cooler in the raw water
-circuit. The cooler needs replacing, not flushing.
+**Will another ZF 45 fit in the same space?**
+Compare the exact drawings, reduction ratio, output position, flange and
+service clearance. The family name alone does not establish fit.
 
-**My gearbox is slow to engage. Is it worn out?**
-Not necessarily. Low oil, the wrong oil, a control cable short of full travel or
-a low idle are all cheaper causes.
-
-**Why do marine gearboxes fail at the bearing?**
-The thrust bearing takes the propeller's push. A box run behind a misaligned
-shaft fails there before the clutches.
+**Does milky oil tell me which part failed?**
+It can indicate water contamination. Have a mechanic identify where it entered
+and what needs to be inspected before the gearbox is used again.

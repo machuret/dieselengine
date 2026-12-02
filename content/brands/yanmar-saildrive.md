@@ -11,59 +11,53 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-12-03
 ---
 
-# Yanmar & Volvo Saildrives in Australia
+# Yanmar and Volvo Penta saildrives in Australia
 
-A saildrive is not an engine — it is the leg that takes an engine's output
-straight down through the hull. On most Australian production cruising yachts it
-is the component that will cost you the most and worry you the least until it
-does not.
+Find the **saildrive’s own model and serial number** before ordering parts or
+looking up a service interval. A Yanmar engine model alone does not identify
+the drive below it. Volvo Penta also identifies the drive separately from the
+engine. Photograph both plates and keep the latest diaphragm service record
+with the boat.
 
-## The common legs
+## What the drive and engine share
 
-**Yanmar SD20, SD25 and SD60**, and **Volvo Penta 130S** and relatives, under a
-very large share of the Jeanneau, Beneteau, Bavaria, Hanse, Lagoon and Fountaine
-Pajot fleet.
+Yanmar’s SD25 pairs with several small engines. Its documentation has
+separate drawings for the 1GM10, 2YM15, 3YM20 and 3YM30AE packages. The SD
+operation manual also shows the SD25 cooling-water inlet at the leg and the
+hose carrying water onward to the engine pump. Confirm actual routing on the
+boat before using a diagram to identify a fitting.
+[Yanmar SD25 model drawings](https://www.yanmar.com/marine/product/drives/sd25/) ·
+[Yanmar SD Series operation manual, page 39 (PDF)](https://www.yanmar.com/marine/wp-content/uploads/2020/03/0ASDM-M00041-Dec.2025-0_SD-OPM_20251128.pdf#page=39)
 
-## The diaphragm is the whole subject
+<figure class="editorial-visual editorial-visual--diagram">
+  <img src="/images/yanmar-sd25-cooling-layout.svg" width="480" height="254" loading="lazy" decoding="async" alt="A simplified SD25 installation showing the gearbox beside the engine, the leg through the hull and the seawater path from the leg intake to the engine pump.">
+  <figcaption>Typical SD25 arrangement based on Yanmar’s manual. The propulsion path and seawater path do different jobs. Refer to the drawing for your boat’s components and routing.</figcaption>
+</figure>
 
-The leg passes through a hole in the hull, and what keeps the sea out is a
-**rubber diaphragm** clamped between the leg housing and the hull.
+## What to check before buying or arranging a haul-out
 
-It has a manufacturer-specified replacement interval measured in **years, not
-hours**, and changing it is a haul-out job requiring the leg to be separated
-from the hull.
+- **Diaphragm record.** Ask for an invoice or service record that names the drive and gives the replacement date. Compare it with the requirement in the identified drive’s manual. Ask a mechanic to assess undated records before relying on them.
+- **Anodes and coatings.** Confirm the materials and coating specified for the fitted leg and propeller. Give the yard any available history of earlier corrosion or coating work.
+- **Lubricant and seals.** Use the drive manual and ask the workshop to investigate abnormal oil condition. The appearance of the oil cannot identify the entry point on its own.
+- **Repower compatibility.** Ask whether the quote retains the leg or replaces it. Require the drawing for the proposed package and confirm what is included for the hull seal, mounts and controls.
 
-On a second-hand production cruiser, its date is the single most important thing
-to establish, and "I don't know" is the usual answer. See
-[how to check a saildrive diaphragm](/how/how-to-check-a-saildrive-diaphragm/).
-
-## The other four things
-
-**Leg anodes.** An aluminium casting in warm Australian marina water, consumed
-fast, protecting something worth more than a full engine service.
-
-**Antifouling.** Copper-based antifouling on a bare aluminium leg causes exactly
-the corrosion the anodes are fighting. Aluminium-safe systems and correct
-priming matter.
-
-**Leg oil.** Milky means water is entering, usually past the lower seal behind
-the propeller. Fishing line wrapped behind the prop is a very common cause.
-
-**The engine and leg are a family.** Repowering a saildrive boat generally means
-staying within the drive manufacturer's range, or accepting hull and mounting
-work. See [how a saildrive works](/guides/how-a-saildrive-works/).
+Use the [Volvo Penta plate diagrams](https://www.volvopenta.com/en-us/support/find-your-serial-number/)
+to identify an installed Volvo drive, then search the [public support library](https://www.volvopenta.com/support/).
+For the work involved, see [saildrive diaphragm checks](/how/how-to-check-a-saildrive-diaphragm/).
 
 ## Frequently asked questions
 
-**How often should a saildrive diaphragm be replaced?** At the manufacturer\u2019s interval for your leg, which is time-based rather than hours-based. Treat unknown history as overdue.
+**Is the engine manual enough to service the saildrive?**
+Identify the drive and obtain its own documentation. The engine and the drive
+can have different service requirements.
 
-**Can the diaphragm be changed in the water?** No. It is a haul-out job.
+**Can I use a replacement interval from another saildrive model?**
+Check the interval and procedure for the exact model and installation. Ask
+the workshop to explain how it applies to the boat’s service records.
 
-**Why is my leg oil milky?** Water is entering, most often past the lower seal behind the propeller. Fishing line is a common cause.
-
-**Can I antifoul the leg normally?** No. Copper-based antifouling on bare aluminium causes corrosion. Use an aluminium-safe system with correct priming.
-
-**Can I fit a different engine brand to my saildrive?** Not straightforwardly. The leg and engine are a family, and changing brand usually means changing the leg and hull mounting.
+**What if a quote proposes retaining the old leg?**
+Give the supplier the engine and leg identification. Ask for the exact adaptor
+or coupling, installation drawing, and an assessment of the retained leg.

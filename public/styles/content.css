@@ -461,6 +461,19 @@ footer.site nav a:hover { color: var(--color-link); text-decoration: underline; 
 .contact-form .form-note { margin: 0; font-size: var(--type-size-0-84rem); color: var(--color-muted); }
 
 .resource-list { display: grid; gap: var(--space-0-75rem); margin: var(--space-1-25rem) 0 var(--space-2-2rem); }
+.manual-filter label { display: block; margin-block-end: var(--space-0-5rem); font-weight: var(--type-weight-650); }
+.manual-filter input {
+  width: 100%;
+  min-height: var(--space-2-75rem);
+  padding-inline: var(--space-0-75rem);
+  border: var(--border-1px) solid var(--color-control-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+.manual-filter p { margin-block: var(--space-0-5rem) 0; color: var(--color-muted); }
+#manual-directory a[hidden] { display: none; }
 .resource-list a {
   display: grid; grid-template-columns: 1fr auto; gap: var(--space-0-25rem) var(--space-1rem);
   padding: var(--space-1rem) var(--space-1-1rem); border: var(--border-1px) solid var(--color-divider); border-radius: var(--radius-medium);

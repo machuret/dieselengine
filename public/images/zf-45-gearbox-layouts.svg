@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="314" viewBox="0 0 480 314" role="img" aria-labelledby="title">
+  <title id="title">ZF 45 family gearbox layouts</title>
+  <rect width="480" height="314" rx="16" fill="#eef5fa"/>
+  <g font-family="system-ui, sans-serif" fill="#112b46">
+    <text x="20" y="34" font-size="21" font-weight="700">How the output shaft sits</text>
+    <g fill="#fff" stroke="#a1bbce" stroke-width="2">
+      <rect x="20" y="54" width="440" height="70" rx="8"/>
+      <rect x="20" y="135" width="440" height="70" rx="8"/>
+      <rect x="20" y="216" width="440" height="70" rx="8"/>
+    </g>
+    <g fill="#d6e7f2" stroke="#215d82" stroke-width="2">
+      <rect x="292" y="69" width="60" height="41" rx="6"/>
+      <rect x="292" y="149" width="60" height="41" rx="6"/>
+      <rect x="292" y="230" width="60" height="41" rx="6"/>
+    </g>
+    <g font-size="18" font-weight="700">
+      <text x="34" y="82">ZF 45-1</text>
+      <text x="34" y="163">ZF 45 C</text>
+      <text x="34" y="244">ZF 45 A</text>
+    </g>
+    <g font-size="16">
+      <text x="34" y="104">Parallel offset</text>
+      <text x="34" y="185">Coaxial</text>
+      <text x="34" y="266">Down-angle</text>
+    </g>
+    <path d="M224 82h86m-86 88h86m-86 75h86" stroke="#135d82" stroke-width="4" fill="none"/>
+    <path d="M334 100h100m-100 70h100m-100 79 100 23" stroke="#925222" stroke-width="4" fill="none"/>
+    <g font-size="14" text-anchor="middle">
+      <text x="252" y="305">Input</text><text x="408" y="305">Output</text>
+    </g>
+  </g>
+</svg>

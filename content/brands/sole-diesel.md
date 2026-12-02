@@ -11,13 +11,16 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-11
+last_updated: 2026-12-03
 ---
 
 # Solé Diesel marine engines in Australia
 
-Solé is a Spanish marinizer working from Mini and industrial blocks, appearing
-in the Australian fleet in imported yachts and in repowers of small auxiliaries.
+Use the exact **Solé model and serial number** and the separate gearbox plate
+to find the manual. Solé’s current catalogue lists the MINI-17 at 11.8 kW
+and the MINI-29 at 20 kW, both at 3,600 rpm. The numbers in the model names
+identify the engines. Match the version before applying a catalogue figure
+to an older installation. [Solé Advance engine catalogue](https://soleadvance.com/en/engines)
 
 ## Where you find them
 
@@ -25,8 +28,9 @@ in the Australian fleet in imported yachts and in repowers of small auxiliaries.
 
 **SDZ** series and the larger range.
 
-Most often encountered as a factory fit in European-built yachts, or as a chosen
-repower where a compact, mechanically simple auxiliary suits the installation.
+The linked [MINI operator manual](#brand-manuals) covers the MINI-17, 29, 33,
+44 and 55. The [output chart](#brand-output) shows four current catalogue
+examples. Ask for the installation drawing for the exact gearbox on the quote.
 
 ## What owners should know
 
@@ -35,13 +39,9 @@ industrial block and its network; marine componentry — heat exchanger, manifol
 sea water pump, panel, loom — is Solé's own and comes through the marine
 channel.
 
-**The Australian network is thin.** This is the main practical consideration.
-Establish where marine-specific parts are held and what the lead time is before
-committing to a job, and carry spares for offshore work.
-
-**Mechanical simplicity is the compensation.** Much of the range has no engine
-management to integrate, which means a competent independent can work on it and
-you are not dependent on software access.
+**Confirm local service and parts.** Use the exact model and serial to check
+availability of marine-specific parts. Ask whether the workshop supports the
+engine, gearbox and panel fitted to your boat before booking.
 
 **Keep records.** On an uncommon engine your own documentation is what the next
 mechanic works from, and it is worth more than usual at resale.
@@ -57,12 +57,13 @@ routine service easier for any competent independent workshop.
 
 ## Frequently asked questions
 
-**Are Solé engines well supported in Australia?**
-The network is thinner than for the volume brands. Confirm marine parts
-availability and lead time before booking work.
+**How do I check Solé parts availability in Australia?**
+Give the supplier your model, serial number and any part number already on
+an invoice. Ask them to confirm current stock and delivery to your marina.
 
 **Can an independent work on one?**
-Much of the range is mechanical with no software to license, so yes.
+Ask the workshop about experience with the exact model, control panel and drive
+before booking.
 
 **What spares should I carry?**
 Impeller and cover gasket, belts, filters, and anything specific to your model.

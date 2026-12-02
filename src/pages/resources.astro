@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import site from '../../site.config.json' with { type: 'json' };
-import { brandDocumentation } from '../data/brand-documentation.js';
+import { brandDocumentation, brandPowerCharts } from '../data/brand-documentation.js';
 
 const page = {
   url: '/resources/', title: 'Authoritative Marine Diesel Resources',
@@ -52,24 +52,29 @@ const page = {
     gearbox or saildrive separately. Start with our guide to
     <a href="/how/how-to-identify-your-marine-engine/">identifying a marine engine</a>.
   </p>
-  <div class="resource-list">
-    <a href="/engine-brands/beta-marine/#find-the-right-beta-marine-manual">
+  <div id="manual-filter" class="manual-filter" hidden>
+    <label for="manual-query">Filter by manufacturer or model</label>
+    <input id="manual-query" type="search" aria-controls="manual-directory" />
+    <p id="manual-results" role="status"></p>
+  </div>
+  <div id="manual-directory" class="resource-list">
+    <a href="/engine-brands/beta-marine/#find-the-right-beta-marine-manual" data-models="Beta 20 Beta 25 Beta 30 Beta 38">
       <strong>Beta Marine manuals and parts lists</strong>
       <span>Find the engine operator manual, illustrated parts list and gearbox or saildrive documentation.</span>
       <em>Beta Marine owner guide →</em>
     </a>
-    <a href="/engine-brands/volvo-penta/#find-the-right-volvo-penta-manual">
+    <a href="/engine-brands/volvo-penta/#find-the-right-volvo-penta-manual" data-models="D1 D2 D4 D6 130S">
       <strong>Volvo Penta manuals and plate diagrams</strong>
       <span>Find the public manual lookup and identify the numbers on your engine and drive plates.</span>
       <em>Volvo Penta owner guide →</em>
     </a>
-    <a href="/engine-brands/yanmar/#find-the-right-yanmar-manual">
+    <a href="/engine-brands/yanmar/#find-the-right-yanmar-manual" data-models="2YM15 3YM20 3YM30AE 3JH40 4JH45 4JH57 4JH80 4JH110">
       <strong>Yanmar YM and JH-CR manuals</strong>
       <span>Match the model on your plate to the official manual and find support for older engines.</span>
       <em>Yanmar owner guide →</em>
     </a>
     {Object.entries(brandDocumentation).map(([slug, entry]) => (
-      <a href={`/engine-brands/${slug}/#brand-manuals`}>
+      <a href={`/engine-brands/${slug}/#brand-manuals`} data-models={brandPowerCharts[slug]?.models.map(({ model }) => model).join(' ')}>
         <strong>{entry.name} manuals and documentation</strong>
         <span>{entry.note}</span>
       </a>
@@ -115,3 +120,30 @@ const page = {
     </a>
   </div>
 </Page>
+
+<script>
+  const filter = document.querySelector<HTMLElement>('#manual-filter');
+  const input = document.querySelector<HTMLInputElement>('#manual-query');
+  const status = document.querySelector<HTMLElement>('#manual-results');
+  const normalize = (value: string) => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const cards = [...document.querySelectorAll<HTMLElement>('#manual-directory > a')].map((element) => ({
+    element,
+    text: normalize(`${element.textContent ?? ''} ${element.dataset.models ?? ''}`),
+  }));
+
+  if (filter && input && status) {
+    filter.hidden = false;
+    const update = () => {
+      const terms = normalize(input.value).split(/\s+/).filter(Boolean);
+      let count = 0;
+      for (const { element, text } of cards) {
+        const matches = terms.every((term) => text.includes(term));
+        element.hidden = !matches;
+        if (matches) count++;
+      }
+      status.textContent = count ? `${count} ${count === 1 ? 'guide' : 'guides'}` : 'No matching guides. Try the manufacturer name.';
+    };
+    input.addEventListener('input', update);
+    update();
+  }
+</script>
