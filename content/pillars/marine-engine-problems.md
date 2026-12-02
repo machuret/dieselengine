@@ -11,14 +11,13 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-09
+last_updated: 2026-12-01
 ---
 
 # Marine Diesel Engine Problems and Symptoms
 
-Start with what your engine is actually doing. Each symptom below links to a
-page with the likely causes ranked by how often they turn out to be the answer,
-how a marine mechanic confirms each one, and what the repair costs.
+Choose the symptom you observed. Each guide explains when to stop, what details
+to record and what a marine mechanic may check.
 
 ## Shut down now if you see any of these
 
@@ -36,12 +35,13 @@ a small problem becomes a rescue. These four mean shut down and assess.
 - **[Water in the cylinders](/marine-engine-problems/water-in-cylinders/)** —
   do not crank the engine. Cranking a hydrolocked engine bends rods.
 
-If you are underway and unsure, the safe order is: reduce load, check for
-cooling water at the exhaust, shut down, then diagnose.
+If you are under way, follow your vessel’s emergency plan and keep control of
+the boat. See the [emergency shutdown guide](/guides/emergency-engine-shutdown/)
+before investigating.
 
 ## Cooling and overheating
 
-The largest category in marine diesel, and the most preventable.
+Start here for changes in temperature, cooling-water discharge or coolant level.
 
 - **[Marine engine overheating](/marine-engine-problems/marine-engine-overheating/)**
 - **[No water from the exhaust](/marine-engine-problems/no-water-from-exhaust/)**

@@ -15,13 +15,22 @@ export function getStaticPaths() {
 
 const { page } = Astro.props;
 const { Content } = page;
+const lossOfRawWater = page.url === '/marine-engine-problems/no-water-from-exhaust/';
 ---
 <Page page={page}>
   <h1 slot="cover">{page.h1}</h1>
+  <Fragment slot="before-toc">
+    {lossOfRawWater && (
+      <div id="shut-down-now" class="safety safety--opening" role="note" aria-label="Immediate safety actions">
+        <p><strong>Shut down as soon as it is safe to do so.</strong> If the usual water discharge from a wet exhaust drops sharply or stops, follow your vessel’s emergency plan. Keep control of the vessel and leave the engine off until the cause has been found and corrected.</p>
+        <p><a href="/guides/emergency-engine-shutdown/">Open emergency shutdown guidance</a>.</p>
+        {!page.reviewer && <p class="safety-review">Technical review pending.</p>}
+      </div>
+    )}
+  </Fragment>
   {page.url === '/find-a-marine-mechanic/' ? (
     <>
-      <p class="kicker">Verified Australian directory</p>
-      <p class="lead">Start with a current provider listing, then use the detailed trade, pricing and booking guide below to choose the right specialist.</p>
+      <p class="lead">Browse published providers or choose your region for local access and booking information. Ask the business to confirm its qualifications, experience with your engine and availability.</p>
       <ProviderDirectory />
       <div class="mechanic-details"><Content /></div>
     </>

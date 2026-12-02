@@ -100,10 +100,22 @@ function transform(children) {
 
       // --- tables: wrap for horizontal scroll --------------------------------
       if (node.type === 'element' && node.tagName === 'table') {
+        const heading = out.findLast((item) => item.type === 'element' && /^h[2-6]$/.test(item.tagName));
+        out.push({
+          type: 'element',
+          tagName: 'p',
+          properties: { className: ['table-scroll-hint'] },
+          children: [{ type: 'text', value: 'Scroll across to see all columns.' }],
+        });
         out.push({
           type: 'element',
           tagName: 'div',
-          properties: { className: ['table-scroll'] },
+          properties: {
+            className: ['table-scroll'],
+            role: 'region',
+            tabIndex: 0,
+            ariaLabel: heading ? `${text(heading).trim()} table` : 'Scrollable table',
+          },
           children: [node],
         });
         continue;

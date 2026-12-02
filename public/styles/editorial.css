@@ -63,13 +63,6 @@
 .howto-for a:hover { text-decoration: underline; }
 /* YouSail-governed provider directory */
 .provider-directory { margin: var(--space-4rem) auto 0; max-width: 1180px; padding: var(--space-2rem) var(--space-1-25rem); }
-.provider-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); gap: var(--space-1-25rem); margin-top: var(--space-1-5rem); }
-.provider-card { border: var(--border-1px) solid var(--color-border); background: var(--color-surface); }
-.provider-card__media { min-height: 150px; display: grid; place-items: center; background: var(--color-panel); padding: var(--space-1rem); text-decoration: none; font-size: var(--type-size-3rem); font-weight: var(--type-weight-800); }
-.provider-card__media img { width: 100%; height: 130px; object-fit: contain; }
-.provider-card__body { padding: var(--space-1-1rem); }
-.provider-card__body h3 { margin: 0 0 var(--space-0-5rem); }
-.provider-card__body p { margin: var(--space-0-45rem) 0; }
 .provider-profile { padding-block: var(--space-3rem) var(--space-5rem); }
 .provider-profile__head { display: flex; align-items: center; gap: var(--space-2rem); margin: var(--space-2rem) 0; }
 .provider-profile__head img { width: min(240px,35vw); height: 150px; object-fit: contain; background: var(--palette-white); border: var(--border-1px) solid var(--color-border); padding: var(--space-1rem); }
@@ -299,6 +292,7 @@
   font-size: var(--type-size-0-84rem); line-height: var(--type-leading-1-5); border-top: var(--border-1px) solid var(--color-divider);
 }
 .editorial-visual--lead { margin-top: var(--space-1-6rem); }
+.editorial-visual--diagram img { height: auto; aspect-ratio: auto; object-fit: contain; }
 
 .guide-graphic {
   max-width: none; margin: var(--space-2-5rem) 0; padding: clamp(var(--space-1-1rem), var(--space-3vw), var(--space-1-5rem));
@@ -496,12 +490,6 @@
 .mechanic-details > h1:first-child, .mechanic-details > h1:first-child + p { display: none; }
 .provider-directory { padding: var(--space-1-35rem) 0 var(--space-2-25rem); margin: var(--space-1rem) 0 var(--space-2rem); border-bottom: var(--border-1px) solid var(--color-border); }
 .provider-directory > .eyebrow { color: var(--color-link); }
-.provider-card {
-  overflow: hidden; border-color: var(--color-border); border-radius: var(--radius-large);
-  background: var(--color-surface); box-shadow: var(--shadow-provider-card);
-}
-.provider-card__media { background: var(--color-inset); color: var(--color-link); }
-.provider-card__body > a { font-weight: var(--type-weight-650); text-decoration: none; }
 .provider-hero img { object-position: center; }
 .provider-actions a {
   min-height: 44px; padding: var(--space-0-65rem) var(--space-0-9rem); border: var(--border-1px) solid var(--color-link);

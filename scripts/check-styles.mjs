@@ -117,6 +117,7 @@ function checkSource() {
   };
   for (const { file, ast, offset } of parsed) {
     ast.walkAtRules('import', (rule) => {
+      if (file === 'src/styles/ui.css' && rule.params === '"tailwindcss/utilities.css" source(none)') return;
       const match = rule.params.match(/^url\(["'](\/styles\/[a-z-]+\.css)["']\)$/);
       if (file !== 'public/styles.css' || !match || !existsSync(resolve(root, 'public' + match[1]))) {
         fail(file, offset + rule.source.start.line, 'CSS imports must point to an existing local stylesheet from the shared entry point');
@@ -137,7 +138,10 @@ function checkSource() {
         }
         if (hasFallback(value)) fail(file, line, 'define fallback values in tokens.css, rather than in var()');
         if (file === tokenFile) return;
-        for (const literal of literals(prop, value)) {
+        // Font-face descriptors declare the file's family and weight range before custom properties resolve.
+        const fontFaceDescriptor = ['font-family', 'font-weight'].includes(prop)
+          && declaration.parent.type === 'atrule' && declaration.parent.name === 'font-face';
+        for (const literal of fontFaceDescriptor ? [] : literals(prop, value)) {
           fail(file, line, `${prop}: ${literal.value} must use a ${literal.kind} token`);
         }
         if (/^(?:box-shadow|text-shadow)$/.test(prop) && !/^(?:none|inherit|initial|unset|revert|var\(--shadow-)/.test(value)) {

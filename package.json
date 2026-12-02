@@ -14,11 +14,25 @@
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.1",
-    "astro": "^7.3.2"
+    "@astrojs/react": "^7.0.1",
+    "astro": "^7.3.2",
+    "clsx": "^2.1.1",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-use-measure": "^2.1.7",
+    "tailwind-merge": "^3.7.2"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "css-tree": "3.2.1",
     "parse5": "7.3.0",
-    "postcss": "8.5.28"
+    "postcss": "8.5.28",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
   }
 }

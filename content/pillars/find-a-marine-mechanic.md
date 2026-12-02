@@ -11,7 +11,7 @@ status: ready
 author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-09
+last_updated: 2026-12-01
 ---
 
 ## Start with your location
@@ -33,7 +33,8 @@ directory feed contains a current, attributable business record.
 
 ## Marine work is several different trades
 
-Getting this wrong is the most common way boat owners waste money.
+Choose the trade that matches the job. An alarm wiring fault, an injector bench
+test and a worn shaft bearing may each need a different specialist.
 
 **Marine diesel mechanic / marine engineer.** Servicing, diagnosis, cooling
 system work, fuel systems, most repairs. Your first stop for anything you can't

@@ -20,7 +20,7 @@
   --color-focus: var(--color-link);
   --color-focus-on-navy: var(--color-action-secondary);
   --color-highlight: #5fd3bd;
-  --color-inset: #e8f1f7;
+  --color-inset: var(--color-tint);
   --color-link: var(--palette-link-blue);
   --color-link-hover: #10486e;
   --color-masthead: #354f70;
@@ -33,7 +33,7 @@
   --color-on-navy-muted: #a9c0d4;
   --color-on-link: var(--palette-white);
   --color-surface: var(--palette-white);
-  --color-panel: #f7fafc;
+  --color-panel: var(--color-canvas);
   --color-text: #263e56;
   --color-tint: #e9f4fb;
   --color-warning-text: #89530d;
@@ -41,6 +41,10 @@
   --color-success: #156747;
   --color-disabled-surface: var(--color-inset);
   --color-disabled-text: var(--color-muted);
+  --color-control-border-on-dark: var(--color-on-navy-muted);
+  --color-nav-interaction: color-mix(in srgb, var(--color-on-navy) 10%, transparent);
+  --color-danger-border-subtle: color-mix(in srgb, var(--color-danger) 35%, transparent);
+  --color-photo-caption: var(--palette-cover-dark);
 
   /* Palette */
   --palette-link-blue: #17628e;
@@ -75,6 +79,7 @@
   --type-section-title: clamp(1.5rem, 1.25rem + 1.15vw, 2.15rem);
   --type-subheading: clamp(1.125rem, 1rem + .5vw, 1.35rem);
   --type-label: .8rem;
+  --type-meta: .8125rem;
   --type-body-leading: 1.65;
   --type-title-leading: 1.1;
   --type-heading-leading: 1.25;

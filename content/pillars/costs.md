@@ -12,35 +12,28 @@ author: TBD
 reviewed_by: TBD
 schema: [Article, FAQPage, BreadcrumbList]
 prices_checked: PENDING
-last_updated: 2026-09-09
+last_updated: 2026-12-01
 ---
 
 # What Marine Engine Work Costs in Australia
 
-Verified national price ranges are not yet published. This page explains the
-parts, labour, access, attendance and haul-out variables that make two quotes
-for the same nominal job materially different. We will publish a range only
-when its workshop sample, date, inclusions and assumptions can be stated.
-
-> **Data collection in progress.** Price ranges are being sourced from marine
-> workshops across the ten locations on this site. Figures publish only once a
-> service has a documented sample, and each page carries its own "prices current
-> as at" date.
+Ask each workshop to quote the same job and itemise parts, labour, travel,
+haul-out and testing. This guide explains what to compare while we collect
+enough workshop quotes to publish verified Australian price ranges.
 
 ## What drives a marine engine bill
 
-**Access, more than anything else.** The same impeller change is thirty minutes
-on an open sterndrive installation and half a day on an engine boxed under a
-saloon floor with a bulkhead in front of it. When you get a quote, the first
-question a good mechanic asks is what the boat is — that is why.
+**Engine access.** An exposed impeller housing is easier to reach than one
+behind a bulkhead or under a saloon floor. Send the workshop a photo showing
+the access route and ask whether panels or fittings need to come out.
 
 **Where the work happens.** At the berth, on a mooring by tender, on the water
 under way, or hauled out on the hard. Each step up adds cost, and haul-out is
 charged separately from the engine work.
 
-**Marine specification parts.** A marine alternator, starter or heat exchanger
-is built for salt and vibration and priced accordingly. Fitting the automotive
-equivalent is a false economy that usually fails within a season.
+**Marine specification parts.** Ask for the brand and part number and check
+that the part is specified for your engine and installation. Include required
+seals, consumables and any testing in the written quote.
 
 **What else gets found.** Marine faults cluster. An overheat that cooked the
 exhaust hose means the hose too. A failed impeller means finding every fragment

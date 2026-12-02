@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="248" viewBox="0 0 480 248" role="img" aria-labelledby="chart-title">
+  <title id="chart-title">Four Beta Marine engines at their rated speed</title>
+  <rect width="480" height="248" rx="16" fill="#eef5fa"/>
+  <g font-family="system-ui, sans-serif" fill="#112b46">
+    <text x="24" y="33" font-weight="700" font-size="20">Rated power at 3,600 rpm</text>
+    <path d="M118 53V202 M193 53V202 M268 53V202 M343 53V202 M418 53V202" stroke="#b6c8d8" fill="none"/>
+    <g fill="#215d82">
+      <rect x="118" y="59" width="150" height="23" rx="4"/>
+      <rect x="118" y="95" width="187.5" height="23" rx="4"/>
+      <rect x="118" y="131" width="225" height="23" rx="4"/>
+      <rect x="118" y="167" width="285" height="23" rx="4"/>
+    </g>
+    <g font-size="17" font-weight="600">
+      <text x="24" y="77">Beta 20</text>
+      <text x="24" y="113">Beta 25</text>
+      <text x="24" y="149">Beta 30</text>
+      <text x="24" y="185">Beta 38</text>
+      <text x="277" y="77">20</text>
+      <text x="315" y="113">25</text>
+      <text x="352" y="149">30</text>
+      <text x="412" y="185">38</text>
+    </g>
+    <g text-anchor="middle" font-size="17">
+      <text x="118" y="226">0</text>
+      <text x="193" y="226">10</text>
+      <text x="268" y="226">20</text>
+      <text x="343" y="226">30</text>
+      <text x="418" y="226">40 hp</text>
+    </g>
+  </g>
+</svg>

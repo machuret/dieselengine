@@ -2,7 +2,8 @@
 import { comparisonsForBrand } from '../data/engine-comparisons.js';
 const { page } = Astro.props;
 const slug = page.url.match(/^\/engine-brands\/([^/]+)\/$/)?.[1];
-const comparisons = slug ? comparisonsForBrand(slug) : [];
+// The Beta Marine guide includes its own sourced model table and chart.
+const comparisons = slug && slug !== 'beta-marine' ? comparisonsForBrand(slug) : [];
 const models = [];
 for (const comparison of comparisons) {
   const side = comparison.left.slug === slug ? 'left' : 'right';

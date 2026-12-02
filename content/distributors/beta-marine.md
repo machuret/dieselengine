@@ -1,10 +1,12 @@
 ---
 url: /distributors/beta-marine/
-title: Beta Marine Engine Distributors In Australia
+title: Beta Marine Engine Distributors in Australia
 page_type: distributor
 wave: 3
 primary_keyword: beta marine distributors australia
-secondary_keywords: [beta marine dealer australia, beta marine kubota parts, beta marine sailboat engine]
+secondary_keywords: [beta diesel australia, beta marine dealer australia, beta marine parts australia]
+search_intent: Find the Australian Beta Marine distributor and identify the right contact for parts, service or repower
+meta_description: Contact Beta Diesel Australia for parts and servicing, find the manufacturer's dealer locator, and learn what to send with a Beta Marine enquiry.
 priority: P1
 parent: /distributors/
 status: ready
@@ -12,86 +14,41 @@ author: TBD
 reviewed_by: TBD
 provider_count: 0
 schema: [Article, FAQPage, BreadcrumbList]
-last_updated: 2026-09-10
+last_updated: 2026-12-01
 ---
 
 # Beta Marine engine distributors in Australia
 
-Beta Marine is a British marinizer of Kubota industrial engines, and it occupies
-a specific and well-earned niche in the Australian sailing fleet: repowering
-older yachts whose original auxiliary is beyond economic repair.
+[Beta Diesel Australia](https://www.betadiesel.com.au/) identifies itself as the Australian distributor for Beta Marine propulsion engines. It publishes a Taren Point, NSW contact for engines, marine parts and service enquiries. Start there for serial-specific parts, an older engine manual or help identifying your local support options.
+
+## Contact Beta Diesel Australia
+
+- **Phone:** [02 9525 1878](tel:+61295251878)
+- **Email:** [sales@betadiesel.com.au](mailto:sales@betadiesel.com.au)
+- **Address:** 3/38 Alexander Avenue, Taren Point NSW 2229. Showroom visits are by appointment.
+- **Sources checked 1 December 2026:** [Australian distributor contact page](https://www.betadiesel.com.au/contact-us) and [Beta Marine dealers and international distributors](https://betamarine.co.uk/dealers-and-distributors/).
+
+## Send the information that lets them help
+
+| Your enquiry | Include | Ask the supplier or workshop to confirm |
+| --- | --- | --- |
+| An impeller, heat-exchanger or exhaust part | Beta model, WOC or serial number, and photos of the fitted component and label. | Exact part number and any gasket or seal the job requires. |
+| A marine gearbox or saildrive question | A photo of the drive plate with its model and ratio, plus the engine model. | Which drive manual and parts list apply to the installed unit. |
+| Help accessing a local workshop | Your marina or suburb, engine model, the work needed and whether the boat is afloat. | Experience with the exact model and whether attendance is at the berth, in a workshop or during haul-out. |
+| An engine replacement | Engine and drive plate photos, engine-bay measurements and whether the existing drive will be retained. | The drawing for the proposed engine and gear or adaptor, included equipment, and who handles commissioning and Australian warranty support. |
+
+Use the [Beta Marine model and manual guide](/engine-brands/beta-marine/#find-the-right-beta-marine-manual) to identify the documents to attach. Beta's [spares site](https://betamarine.ltd.uk/) uses the WOC number to identify the build specification. For a base-engine item, ask the supplier to confirm the exact Kubota part against the engine identification. For the marine cooling and exhaust equipment, start with the Beta parts list. [Beta Marine seagoing parts lists](https://betamarine.co.uk/literature-downloads-seagoing/)
+
+## Find a Beta Marine workshop near your boat
+
+Use the [manufacturer's dealer and distributor locator](https://betamarine.co.uk/dealers-and-distributors/) or ask the Australian distributor who covers your marina. Confirm whether the workshop handles the engine, the gearbox or saildrive, and any warranty work you need. If a part has to travel, confirm availability and delivery to your boat before arranging the job.
 
 {{DEALERS:beta-marine}}
 
-## The Kubota question, which is the whole story
-
-Beta's engines are Kubota industrial blocks, marinised. That single fact drives
-the ownership case:
-
-**The base engine has an enormous Australian support network.** Kubota is
-everywhere in agriculture, construction and groundcare here. Filters, belts,
-seals, gaskets, injectors and many internal parts are supported through a
-footprint that dwarfs any marine network.
-
-**Marine componentry comes through the marine channel** — heat exchanger,
-marine exhaust manifold, sea water pump, gearbox interface, wiring loom and
-panel. These are Beta's own parts.
-
-For a cruising sailor, especially one going somewhere remote, being able to
-source base engine parts from a tractor dealer in a country town is a genuine
-argument.
-
-## Why they appear in repowers
-
-Beta built its reputation on being straightforward to fit into boats designed for
-something else:
-
-- **Mechanical engines** with no engine management to integrate
-- **Conventional installation** — shaft drive is standard, and mounting is
-  designed to be adaptable
-- **Simple panels and looms** rather than proprietary networks
-- **Serviceable by a competent owner**, which matters offshore
-
-That is why they turn up in older Catalinas, Adams designs, timber cruisers and
-anything whose original auxiliary is now unobtainable.
-
-## Where the network is thinner
-
-Beta's Australian presence is smaller than the volume brands'. Confirm:
-
-- Where the marine-specific parts are held
-- Lead time for something not in the country
-- Who locally has actually installed one
-
-For a boat that stays coastal, this is a minor consideration. For a boat heading
-offshore, carry the marine-specific spares.
-
-## What to ask before booking
-
-1. Which parts are Kubota base engine, and which are Beta marine?
-2. Where are the Beta marine parts held in Australia?
-3. Has this workshop installed one before?
-4. Does the installation suit my existing beds, shaft and exhaust?
-5. What panel and loom comes with it?
-
 ## Frequently asked questions
 
-**Who distributes Beta Marine in Australia?**
-Beta operates through appointed marine points. The manufacturer's locator is the
-authoritative list.
+**Who should I ask for a Beta Marine part in Australia?**
+Send a photo of the engine identification label and the part to Beta Diesel Australia. Give the WOC or serial number and ask for the applicable part number.
 
-**Are Beta Marine engines just Kubota engines?**
-They are marinised Kubota industrial blocks. The base engine has enormous
-Australian parts support; the marine componentry is Beta's own.
-
-**Why are they popular for repowers?**
-They are mechanical, conventionally installed, adaptable to existing beds and
-shafts, and free of proprietary engine management to integrate.
-
-**Can I get parts in a country town?**
-Base engine items, often yes, through the Kubota network. Marine-specific parts
-come through the marine channel.
-
-**What should I carry as spares offshore?**
-The marine-specific items — impeller, heat exchanger parts, belts — plus base
-engine filters. It is the marine half that is harder to find remotely.
+**What if the boat has a Beta engine on an older saildrive?**
+Identify the engine and saildrive separately. Beta publishes adaptor options for specific legs. Ask the workshop to confirm the exact adaptor and retained leg, then obtain the respective engine and drive manuals. See the [Beta 30 saildrive examples](https://betamarine.co.uk/portfolio/beta-30-saildrive/).

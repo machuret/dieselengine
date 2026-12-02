@@ -1,7 +1,8 @@
 ---
 import LinkCard from '../../components/LinkCard.astro';
+import BusinessListings from '../../components/BusinessListings.astro';
 import Page from '../../layouts/Page.astro';
-import { providers, providerLocation } from '../../lib/providers.js';
+import { providers, providerLocation, providerCard } from '../../lib/providers.js';
 import site from '../../../site.config.json' with { type: 'json' };
 
 export function getStaticPaths() {
@@ -80,7 +81,10 @@ const page = {
   <p>For an active fault, record alarms, temperature, rpm, smoke colour and when the symptom occurs. Do not restart an engine after loss of cooling water, oil-pressure alarm, fuel spray or suspected internal water entry.</p>
 
   {similar.length > 0 && (
-    <section class="related-paths"><h2>Similar providers</h2><div class="path-cards">{similar.map((item) => <LinkCard href={`/providers/${item.slug}/`}><strong>{item.name}</strong><span>{providerLocation(item)} →</span></LinkCard>)}</div></section>
+    <section class="related-paths">
+      <h2>Similar providers</h2>
+      <BusinessListings items={similar.map(providerCard)} />
+    </section>
   )}
 
   <div class="path-cards provider-related">

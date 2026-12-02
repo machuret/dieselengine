@@ -68,6 +68,7 @@ const services = allPages.filter((p) => p.pageType === 'service-national');
 const featuredServices = services.slice(0, 12);
 const socialImage = new URL(site.socialImage, site.domain).href;
 const homeTitle = `${site.name} | Australian Engine Guides & Repair Help`;
+const mobileHeroMedia = '(max-width: 37.999rem)';
 
 const jsonld = {
   '@context': 'https://schema.org',
@@ -84,6 +85,7 @@ const jsonld = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{homeTitle}</title>
     <meta name="description" content={site.description} />
+    {site.heroFigure?.mobileSrc && <link rel="preload" as="image" href={site.heroFigure.mobileSrc} media={mobileHeroMedia} fetchpriority="high" />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
@@ -115,37 +117,20 @@ const jsonld = {
         <div class="hero-main">
           <h1>Marine Diesel <em>Resource</em></h1>
           <p class="hero-lede">
-            Practical guides for Australian boat owners. Learn what a symptom can tell you,
-            what to record and how to prepare for a conversation with a marine mechanic.
+            Australian guides to engine faults, maintenance and finding the right marine mechanic.
           </p>
           <div class="hero-actions">
-            <a class="hero-action" href="#resource-library">Browse resources</a>
-            <a class="hero-action hero-action--secondary" href="#triage-h">Find my engine symptom</a>
+            <a class="hero-action" href="#triage-h">Find my engine symptom</a>
+            <a class="hero-action hero-action--secondary" href="#resource-library">Browse resources</a>
           </div>
-          <ul class="hero-proof" aria-label="About this guide">
-            <li>Independent advice</li><li>Australian waters</li><li>Safety guidance</li>
-          </ul>
         </div>
         {site.heroFigure && <picture class="hero-photo">
-          {site.heroFigure.mobileSrc && <source media="(max-width: 37.999rem)" srcset={site.heroFigure.mobileSrc} width="677" height="941" />}
+          {site.heroFigure.mobileSrc && <source media={mobileHeroMedia} srcset={site.heroFigure.mobileSrc} width="677" height="941" />}
           <img src={site.heroFigure.src} alt={site.heroFigure.alt} width="1672" height="941" fetchpriority="high" />
         </picture>}
        </div>
-       <aside class="hero-guides" aria-label="Featured guides">
-         <a href="/marine-engine-problems/">
-           <strong>Start with the symptom</strong>
-           <span>Find the next check for lost cooling water, hard starting, overheating, smoke and other common faults.</span>
-           <span class="hero-guide-link">Browse the fault guides →</span>
-         </a>
-         <a href="/guides/marine-diesel-maintenance-checklist/">
-           <strong>Build a maintenance routine</strong>
-           <span>Use the checklist to plan service work, keep records and check what’s due before the next trip.</span>
-           <span class="hero-guide-link">Open the maintenance checklist →</span>
-         </a>
-       </aside>
-      </section>
-        <aside class="triage symptom-index wrap" aria-labelledby="triage-h">
-          <h2 id="triage-h">What is your engine doing?</h2>
+        <section class="triage symptom-index" aria-labelledby="triage-h">
+          <h2 id="triage-h" tabindex="-1">What is your engine doing?</h2>
           <ul>
             {TRIAGE.map((t) => (
               <li data-sev={t.sev}>
@@ -158,10 +143,26 @@ const jsonld = {
           </ul>
           <p class="all"><a href="/marine-engine-problems/">All 35 symptoms <span aria-hidden="true">&rarr;</span></a></p>
           <p class="all"><a href="/guides/emergency-engine-shutdown/">Emergency shutdown guidance <span aria-hidden="true">&rarr;</span></a></p>
-        </aside>
+        </section>
+      </section>
+
+      <NetworkSupporters />
+
+      <aside class="hero-guides wrap" aria-label="Featured guides">
+        <a href="/marine-diesel-engines/">
+          <strong>Understand your marine diesel</strong>
+          <span>Learn how fuel, cooling, exhaust and drive systems work together.</span>
+          <span class="hero-guide-link">Browse engine guides →</span>
+        </a>
+        <a href="/guides/marine-diesel-maintenance-checklist/">
+          <strong>Build a maintenance routine</strong>
+          <span>Use the checklist to plan service work, keep records and check what’s due before the next trip.</span>
+          <span class="hero-guide-link">Open the maintenance checklist →</span>
+        </a>
+      </aside>
 
       <section class="trust-strip wrap" aria-label="What you will find here">
-        <p><strong>Independent advice</strong><span>No repair shop, parts sales or hidden pitch.</span></p>
+        <p><strong>Independent advice</strong><span>YouSail publishes this guide. Paid referrals are disclosed on the provider listing.</span></p>
         <p><strong>Australian context</strong><span>Local labour, marina access and pricing variables.</span></p>
         <p><strong>Safety first</strong><span>Clear stop-now warnings before troubleshooting.</span></p>
       </section>
@@ -282,7 +283,6 @@ const jsonld = {
       )}
     </main>
 
-    <NetworkSupporters />
     <SiteFooter />
   </body>
 </html>

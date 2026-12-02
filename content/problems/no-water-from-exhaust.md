@@ -12,114 +12,76 @@ author: TBD
 reviewed_by: TBD
 prices_checked: PENDING
 schema: [TechArticle, FAQPage, BreadcrumbList]
-last_updated: 2026-09-09
+last_updated: 2026-12-01
 ---
 
 # No water coming out of the exhaust
 
-Your engine is raw-water cooled. Seawater is drawn in through the hull, pumped
-through the engine, and discharged with the exhaust. If water has stopped coming
-out of the transom, the engine has stopped being cooled — and a marine diesel
-with no cooling water destroys itself in minutes, not hours.
+On a marine diesel with a wet exhaust, a sharp drop in the usual discharge can
+indicate interrupted raw-water flow. For example, the [Yanmar YM series operation
+manual](https://www.yanmar.com/marine/wp-content/uploads/2020/03/0AYMM-M0002E_2025.02.pdf#page=49)
+calls for an immediate stop when discharge is low. Use the operator’s manual
+for your exact engine and the emergency plan for your vessel.
 
-## Shut down now
+## Possible causes of lost raw-water flow
 
-**Stop the engine.** This is not a fault to investigate while running.
+The clues below help a mechanic plan the inspection. The same clue can point
+to more than one fault.
 
-Beyond the engine damage, the exhaust hose on most installations is rubber, kept
-alive only by the water flowing through it. Without that water it can melt or
-burn through, which puts hot exhaust gas into the engine bay and opens a hole
-below or near the waterline. Overheating here is a fire and flooding risk, not
-only a mechanical one.
+| Possible cause | What a mechanic may check | What to record |
+|---|---|---|
+| Closed seacock | Whether the correct intake valve is open and the valve works | Recent haul-out, servicing or valve changes |
+| Blocked strainer or intake | Debris in the strainer and whether water can enter through the hull fitting | Weed, plastic or shallow water encountered before the change |
+| Damaged impeller or pump drive | Impeller condition, pump drive and any missing fragments downstream | Last impeller change and any recent cooling work |
+| Collapsed or leaking suction hose | Hose condition and connections between the intake and pump | Whether flow changed under load and any visible leaks |
+| Restricted heat exchanger or exhaust mixing elbow | Deposits, corrosion and restrictions in the water path | Whether the flow fell gradually and any earlier alarms or loss of power |
 
-If you are under way and this is your only engine, anchor if you can before you
-begin diagnosing.
+## What to record with the engine off
 
-## Likely causes, ranked
-
-| Cause | How common | Confirms it | Typical fix |
-|---|---|---|---|
-| Blocked raw water strainer | Very common | Clear bowl full of weed, plastic or growth | Clear it — minutes |
-| Seacock closed | Common | Handle not aligned with the hose | Open it, then inspect the impeller |
-| Failed impeller | Very common | Blades missing or set hard | Replace; recover every fragment |
-| Blocked intake or scoop | Common | Strainer clear but no flow when hose cracked open | Clear the skin fitting |
-| Collapsed suction hose | Occasional | Soft hose, flow fine at idle only | Replace hose |
-| Blocked heat exchanger | Occasional | Flow drops progressively over weeks | Service the stack |
-| Pump shaft or drive failure | Less common | Pump turns but no flow; salt weep at the seal | Rebuild or replace pump |
-| Blocked exhaust elbow | Less common | Back pressure, soot, power loss beforehand | Replace elbow |
-
-**Start at the top of that list.** The first two are free and account for a
-large share of cases. The most expensive possibilities are also the least
-likely.
-
-## What you can check yourself
-
-With the engine **off**:
-
-- **The seacock.** Is it open? A closed seacock is the single most common cause
-  after a trip on the hard, and running even briefly against it destroys the
-  impeller.
-- **The strainer.** Close the seacock first, open the strainer, clear it, close
-  it, reopen the seacock. Weed, plastic bags and shell are the usual finds.
-- **The impeller.** If you carry a spare and know the engine, this is the most
-  worthwhile repair to be able to do yourself. **Account for every blade** — a
-  missing one is downstream in the heat exchanger and will cause the same
-  problem again within hours.
-
-Do not run the engine to "see if it clears". Every second without water is
-damage.
+Once the vessel is secure and the engine cannot start unexpectedly, note when
+the discharge changed, the engine speed, alarm messages and temperature. If
+the seacock and strainer are safely visible, photograph the valve position and
+any visible debris. Leave unopened hoses and fittings alone if you are unsure
+how to isolate the intake. Follow the manual or get help from a marine mechanic.
 
 → [Impeller replacement](/services/impeller-replacement/) ·
 [Raw water system repair](/services/raw-water-system-repair/)
 
 ## When to call a mechanic
 
-If the strainer, seacock and impeller are all good and there is still no flow,
-stop. The remaining causes — a blocked exchanger, a failed pump, a collapsed
-hose, a blocked elbow — need someone who can pressure-test the circuit rather
-than guess at it.
-
-Call immediately, rather than after another attempt, if the engine reached
-operating temperature or the alarm sounded while running dry.
+Contact a [marine mechanic](/find-a-marine-mechanic/) if the cause is unclear,
+there was an overheat alarm, or you see signs of exhaust damage or a leak. Keep
+the engine off until the cause is corrected. Use the emergency guide if you need
+help keeping people or the vessel safe.
 
 ## What diagnosis costs
 
-Usually charged as attendance plus time, and a raw water fault is normally found
-within the first hour because the diagnostic order is short and cheap.
+Ask the workshop to separate travel, diagnostic time, parts and any extra
+access or haul-out costs. Agree on a spending limit before further work goes
+ahead. Quoted time will depend on access and where the restriction or failure is.
 
 {{PRICE_TABLE:no-water-from-exhaust}}
 
 → [What marine engine work costs in Australia](/costs/)
 
-## Common on these engines
-
-Any raw-water-cooled marine diesel can do this, but impellers and strainers
-cause it disproportionately on engines that sit between uses — yacht
-auxiliaries and seasonal boats especially.
-
-→ Yanmar ·
-Volvo Penta ·
-Beta Marine ·
-Marine engine brands
-
 ## Frequently asked questions
 
 **Can I motor a short distance without cooling water?**
-No. Damage begins within a minute or two, and the exhaust hose can melt. Anchor
-or get a tow.
+Shut down as soon as it is safe to do so and follow the vessel’s emergency plan.
+Arrange assistance if you cannot proceed safely.
 
 **How long can a marine diesel run dry?**
-Impellers are damaged almost immediately. Serious engine damage follows within
-minutes. Treat it as zero.
+There is no safe run time to rely on. Shut down as soon as you can do so safely
+and have the cause checked before restarting.
 
 **Water was coming out and then stopped — what changed?**
-Most often the strainer blocked with something the boat passed through, or the
-impeller finally shed its blades. Both are found in the first ten minutes.
+A restriction at the intake, a blocked strainer or a pump fault could explain a
+sudden change. Note what happened just before it and share that with the mechanic.
 
 **There is water but much less than usual — same problem?**
-Yes, earlier in its progression. Reduced flow is the warning; act on it now
-rather than after it stops entirely.
+A sharp drop can signal a cooling fault. Follow the shutdown guidance for your
+engine and vessel, and have the cause checked before running again.
 
 **Should I carry a spare impeller?**
-Yes, with the gaskets and the tools. It converts the most likely breakdown you
-will have into an inconvenience.
+Check the engine manual for the correct impeller, seals and tools. A spare is
+useful when the work can be done safely and the person doing it knows the procedure.

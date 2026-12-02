@@ -5,37 +5,40 @@ import SourcePanel from '../../components/SourcePanel.astro';
 import site from '../../../site.config.json' with { type: 'json' };
 
 const headings = [
-  { depth: 2, slug: 'stop-now', text: 'When to stop now' },
+  { depth: 2, slug: 'stop-now', text: 'When to shut down' },
   { depth: 2, slug: 'immediate-priorities', text: 'Immediate priorities' },
   { depth: 2, slug: 'do-not-restart', text: 'Do not restart to test it' },
   { depth: 2, slug: 'before-next-trip', text: 'Prepare before the next trip' },
 ];
 const page = {
   url: '/guides/emergency-engine-shutdown/', title: 'Emergency Marine Engine Shutdown Guide',
-  seoTitle: 'Emergency Marine Engine Shutdown Guide', pageType: 'decision', status: 'ready',
-  author: site.defaultAuthor, reviewer: null, needsReviewer: false, parent: '/marine-diesel-engines/',
-  parentTitle: 'Marine Diesel Engines', schema: ['TechArticle', 'BreadcrumbList'], updated: site.legalUpdated,
+  seoTitle: 'Emergency Marine Engine Shutdown Guide', pageType: 'emergency-guide', status: 'ready',
+  author: site.defaultAuthor, reviewer: null, parent: '/marine-diesel-engines/',
+  parentTitle: 'Marine Diesel Engines', schema: ['TechArticle', 'BreadcrumbList'], updated: '2026-12-01',
   indexable: true, blockers: [], headings, faqs: [],
   description: 'Know when to stop a marine diesel engine and how to prioritise people, fire, flooding and vessel control before investigating the fault.',
   image: '/images/exhaust-elbow-corrosion-comparison.jpg', imageWidth: 1400, imageHeight: 933,
   imageAlt: 'Corroded marine exhaust elbow beside a clean replacement component',
 };
 const sources = [
+  { title: 'NSW Government: Alerting search and rescue services', url: 'https://www.nsw.gov.au/driving-boating-and-transport/waterways-safety-and-rules/emergencies/alerting-rescue-services' },
+  { title: 'ACMA: Marine radio distress and urgency procedures', url: 'https://www.acma.gov.au/marine-radio-protocols-and-procedures' },
   { title: 'Australian Maritime Safety Authority', url: 'https://www.amsa.gov.au/' },
   { title: 'State and territory marine safety agencies', url: 'https://www.amsa.gov.au/about/who-we-are/marine-safety-agencies' },
   { title: 'Bureau of Meteorology marine warnings', url: 'https://www.bom.gov.au/weather-and-climate/specialised-forecasts-and-observations/coasts-and-oceans/marine-weather-safety/marine-weather-hazards-and-warnings' },
 ];
 ---
 <Page page={page}>
-  <p class="kicker">Safety first</p>
-  <h1>Emergency marine engine shutdown</h1>
-  <div class="safety" role="note">
-    <p><strong>This is general preparation guidance, not a substitute for your vessel’s emergency plan or engine manual.</strong> Conditions differ. Information can be incomplete or wrong for your installation. If life or the vessel is at risk, contact the appropriate emergency or marine rescue service.</p>
-  </div>
+  <Fragment slot="before-toc">
+    <h1 class="emergency-title">Emergency marine engine shutdown</h1>
+    <div class="safety safety--opening" role="note" aria-label="Immediate safety actions">
+      <p><strong>Protect people and keep control of the vessel.</strong> Follow your vessel’s emergency plan. Shut down as soon as it is safe to do so if cooling water stops, an oil-pressure or overheat alarm sounds, or there are signs of fire or flooding.</p>
+      <p><strong>In grave and imminent danger, raise distress.</strong> Use marine VHF channel 16 or call Triple Zero (000) if you have mobile service.</p>
+    </div>
+    <p class="safety-review">{page.reviewer ? `Technically reviewed by ${page.reviewer}.` : 'Technical review pending.'} Follow the procedures for your vessel and engine.</p>
+  </Fragment>
 
-  <GuideGraphic variant="emergency" />
-
-  <h2 id="stop-now">When to stop now</h2>
+  <h2 id="stop-now">When to shut down</h2>
   <p>Shut down when continued operation may turn an engine fault into fire, flooding, major mechanical damage or loss of control. Strong stop signals include loss of cooling water at the exhaust, an oil-pressure alarm, rapidly rising temperature, fuel or oil spraying onto hot surfaces, smoke inside the boat, a burning electrical smell, violent vibration, an uncontrolled seawater leak or a sudden heavy mechanical knock.</p>
   <p>The safe way to stop depends on where the boat is. Before removing propulsion, consider traffic, a lee shore, surf, weather and whether another system controls steering or hydraulics. Alert everyone aboard and prepare the alternative means of control—sail, anchor, second engine or assistance—as the situation permits.</p>
 
@@ -47,6 +50,8 @@ const sources = [
     <li><strong>Isolate only when safe and correct.</strong> Fuel, electrical and seawater isolation arrangements vary. Do not guess at valves or switches in smoke, darkness or moving machinery.</li>
     <li><strong>Communicate early.</strong> Give position, people aboard, nature of the problem and assistance required. Do not wait for a manageable situation to become an emergency.</li>
   </ol>
+
+  <GuideGraphic variant="emergency" />
 
   <h2 id="do-not-restart">Do not restart to test it</h2>
   <p>An alarm going silent after shutdown does not mean the cause has disappeared. Restarting without checks can circulate contaminated oil, feed a fire, worsen flooding, destroy an impeller or force seawater into a cylinder. Record the instrument readings, alarm sequence, smoke colour, smell, rpm, weather and what changed immediately before the event.</p>

@@ -1,0 +1,13 @@
+---
+import CarouselCards, { type BusinessCard } from './ui/carousel-cards';
+import '../styles/business-listings.css';
+
+interface Props {
+  items: BusinessCard[];
+}
+
+const { items } = Astro.props;
+---
+{items.length > 1
+  ? <CarouselCards items={items} client:visible />
+  : items.length === 1 && <CarouselCards items={items} />}

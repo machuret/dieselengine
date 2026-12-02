@@ -1,5 +1,5 @@
 ---
-const {mode = "carousel"} = Astro.props;
+import { SponsorMarquee } from './ui/sponsor-marquee';
+import '../styles/ui.css';
 ---
-<yousail-supporters site="marinedieselengine" mode={mode}></yousail-supporters>
-<script is:inline src="/network-supporters.local.js" defer></script>
+<SponsorMarquee client:visible />

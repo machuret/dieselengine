@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="244" viewBox="0 0 480 244" role="img" aria-labelledby="id-title">
+  <title id="id-title">Beta 20 and Beta 25 identification label</title>
+  <rect width="480" height="244" rx="16" fill="#eef5fa"/>
+  <g font-family="system-ui, sans-serif" fill="#112b46">
+    <text x="24" y="35" font-size="21" font-weight="700">Beta 20 and 25 · label location</text>
+    <path d="M42 137h19v-22h133v22h20v54h-30l-10 18H71l-8-18H42z" fill="#d6e7f2" stroke="#215d82" stroke-width="3"/>
+    <rect x="63" y="90" width="129" height="28" rx="8" fill="#d6e7f2" stroke="#215d82" stroke-width="3"/>
+    <rect x="110" y="96" width="46" height="15" rx="2" fill="#215d82"/>
+    <path d="M155 102l36-27h63" fill="none" stroke="#50718b" stroke-width="2"/>
+    <circle cx="155" cy="102" r="4" fill="#215d82"/>
+    <text x="263" y="80" font-size="19" font-weight="700">Rocker cover label</text>
+    <rect x="255" y="98" width="197" height="102" rx="8" fill="#fff" stroke="#b6c8d8" stroke-width="2"/>
+    <g font-size="18">
+      <text x="273" y="125">Engine model</text>
+      <text x="273" y="152">Engine serial number</text>
+      <text x="273" y="179">WOC number</text>
+    </g>
+  </g>
+</svg>

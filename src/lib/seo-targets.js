@@ -17,9 +17,9 @@ const INTENT_BY_TYPE = {
 
 const PILLAR_TARGETS = {
   '/costs/': {
-    h1: 'Marine Engine Repair Costs in Australia',
+    h1: 'How to Compare Marine Engine Repair Quotes in Australia',
     keyword: 'marine engine repair cost Australia',
-    description: 'Compare marine engine repair costs in Australia, including mechanic labour rates, service prices, parts, access charges and quote requirements.',
+    description: 'Compare Australian marine engine repair quotes by checking labour, parts, travel, haul-out and testing. Verified national price ranges are pending.',
   },
   '/how/': {
     h1: 'Marine Diesel Maintenance and Repair Procedures',

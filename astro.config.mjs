@@ -1,9 +1,13 @@
 import { defineConfig } from 'astro/config';
+import react from '@astrojs/react';
+import tailwind from '@tailwindcss/vite';
 import site from './site.config.json' with { type: 'json' };
 import { remarkStripTokens } from './src/lib/remark-strip-tokens.mjs';
 import { rehypeEnhance } from './src/lib/rehype-enhance.mjs';
 
 export default defineConfig({
+  integrations: [react()],
+  vite: { plugins: [tailwind()] },
   site: site.domain,
   output: 'static',
   trailingSlash: 'always',

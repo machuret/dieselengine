@@ -1,5 +1,4 @@
 ---
-import NetworkSupporters from "../components/NetworkSupporters.astro";
 import SiteStyles from '../components/SiteStyles.astro';
 import site from '../../site.config.json' with { type: 'json' };
 import { seoTitle } from '../lib/extract.js';
@@ -173,6 +172,7 @@ const jsonld = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <SiteStyles scope="article" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -197,7 +197,6 @@ const jsonld = {
     <meta name="twitter:image" content={socialImage} />
     <meta name="twitter:image:alt" content={socialImageAlt} />
     <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
-    <SiteStyles scope="article" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -229,6 +228,7 @@ const jsonld = {
       <div class="layout">
         <article class="prose">
           {(page.pageType === 'brand-hub' || page.pageType === 'distributor') && <BrandIdentity page={page} />}
+          <slot name="before-toc" />
           {showToc && (
             <details class="mobile-toc">
               <summary>On this page <span aria-hidden="true">＋</span></summary>
@@ -282,7 +282,6 @@ const jsonld = {
       </div>
     </main>
 
-    {Astro.url.pathname === '/' && <NetworkSupporters />}
 <SiteFooter />
   </body>
 </html>
