@@ -2,6 +2,7 @@
 import site from '../../site.config.json' with { type: 'json' };
 ---
 <div class="site-notice"><a href="/guides/emergency-engine-shutdown/">Engine trouble on the water? Read the emergency shutdown guide.</a></div>
+<p class="site-disclaimer"><strong>Information only.</strong> Part of YouSail. We do not sell marine diesel engines, parts or related products.</p>
 <header class="site">
   <div class="brand" aria-label={`${site.name}, published by ${site.publisherName}`}>
     {/* A propeller-and-water mark: specific to marine, no anchors or rope. */}
@@ -153,6 +154,17 @@ import site from '../../site.config.json' with { type: 'json' };
   }
   .site-notice a { display: grid; align-items: center; min-block-size: var(--space-2-75rem); padding-block: var(--space-0-5rem); color: inherit; font-weight: var(--type-weight-700); }
   .site-notice a:focus-visible { outline-color: var(--color-danger-text); }
+  .site-disclaimer {
+    margin: 0;
+    padding: var(--space-0-5rem) var(--layout-gutter);
+    border-bottom: var(--border-1px) solid var(--color-divider);
+    background: var(--color-inset);
+    color: var(--color-text);
+    text-align: center;
+    font-size: var(--type-size-0-875rem);
+    line-height: var(--type-leading-1-55);
+  }
+  .site-disclaimer strong { color: var(--color-heading); }
   header.site .brand-publisher { color: var(--color-action-secondary); }
   header.site .nav-group summary { color: var(--palette-white); }
   header.site nav .nav-cta { color: var(--palette-heading-navy); background: var(--color-action-secondary); border-radius: var(--radius-pill); }
