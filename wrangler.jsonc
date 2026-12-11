@@ -5,9 +5,8 @@
   "preview_urls": false,
   "routes": [
     {
-      "pattern": "www.marinedieselengine.com.au",
-      "zone_name": "marinedieselengine.com.au",
-      "custom_domain": true
+      "pattern": "www.marinedieselengine.com.au/*",
+      "zone_id": "4d29e29666278c2784cf2e27d3cdedb3"
     }
   ],
   "assets": {
